@@ -25,10 +25,10 @@
 
 
 @section('content')
-    <section id="fv">
+    <section id="fv" class="{{ $errors->any() ? 'no-animation' : '' }}">
         <div class="content-box">
             <div class="left-box">
-                <p class="en">APPOINTMENT</p>
+                <p class="en" data-splitting>APPOINTMENT</p>
                 <h1 class="tit">ご予約</h1>
                 <div class="desc-box">
                     <p>1日で返信します。テキストテキストテキストテキストテキスト</p>

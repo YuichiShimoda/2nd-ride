@@ -17,8 +17,12 @@ const resizeObserver = new ResizeObserver(() => {
 resizeObserver.observe(document.body);
 
 $(window).on('load', function() {
-	ScrollTrigger.refresh();
-	Splitting();
+    ScrollTrigger.refresh();
+    Splitting();
+    $('#fv').addClass("is-show");
+    setTimeout(function() {
+        $('#fv').addClass("is-end");
+    }, 3500);
 });
 
 

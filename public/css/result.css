@@ -33,6 +33,271 @@ body::-webkit-scrollbar {
   width: 100%;
   position: relative;
 }
+#fv.is-show .content-box .tit-box .en {
+  opacity: 1;
+}
+#fv.is-show .content-box .tit-box .en .word .char::before {
+  animation: slashTopLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#fv.is-show .content-box .tit-box .en .word .char::after {
+  animation: slashBottomLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#fv.is-show .content-box .tit-box .tit {
+  transform: scale(1);
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.5s 1.5s ease-in-out;
+}
+#fv.is-show .content-box .desc-box::before {
+  left: -100%;
+  transition: all 0.3s 2s ease-in-out;
+}
+#fv.is-show .content-box .desc-box::after {
+  right: -100%;
+  transition: all 0.3s 2.2s ease-in-out;
+}
+#fv.is-show .content-box .desc-box > p {
+  opacity: 1;
+  transition: all 0.4s 2.2s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(1) {
+  opacity: 1;
+  transition: opacity 0.5s 2.46s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(1) .door.door-left {
+  animation: openDoorLeft 0.7s 2.46s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(1) .door.door-right {
+  animation: openDoorRight 0.7s 2.46s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(2) {
+  opacity: 1;
+  transition: opacity 0.5s 2.52s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(2) .door.door-left {
+  animation: openDoorLeft 0.7s 2.52s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(2) .door.door-right {
+  animation: openDoorRight 0.7s 2.52s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(3) {
+  opacity: 1;
+  transition: opacity 0.5s 2.58s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(3) .door.door-left {
+  animation: openDoorLeft 0.7s 2.58s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(3) .door.door-right {
+  animation: openDoorRight 0.7s 2.58s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(4) {
+  opacity: 1;
+  transition: opacity 0.5s 2.64s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(4) .door.door-left {
+  animation: openDoorLeft 0.7s 2.64s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(4) .door.door-right {
+  animation: openDoorRight 0.7s 2.64s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(5) {
+  opacity: 1;
+  transition: opacity 0.5s 2.7s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(5) .door.door-left {
+  animation: openDoorLeft 0.7s 2.7s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(5) .door.door-right {
+  animation: openDoorRight 0.7s 2.7s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(6) {
+  opacity: 1;
+  transition: opacity 0.5s 2.76s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(6) .door.door-left {
+  animation: openDoorLeft 0.7s 2.76s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(6) .door.door-right {
+  animation: openDoorRight 0.7s 2.76s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(7) {
+  opacity: 1;
+  transition: opacity 0.5s 2.82s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(7) .door.door-left {
+  animation: openDoorLeft 0.7s 2.82s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(7) .door.door-right {
+  animation: openDoorRight 0.7s 2.82s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(8) {
+  opacity: 1;
+  transition: opacity 0.5s 2.88s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(8) .door.door-left {
+  animation: openDoorLeft 0.7s 2.88s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(8) .door.door-right {
+  animation: openDoorRight 0.7s 2.88s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(9) {
+  opacity: 1;
+  transition: opacity 0.5s 2.94s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(9) .door.door-left {
+  animation: openDoorLeft 0.7s 2.94s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(9) .door.door-right {
+  animation: openDoorRight 0.7s 2.94s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(10) {
+  opacity: 1;
+  transition: opacity 0.5s 3s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(10) .door.door-left {
+  animation: openDoorLeft 0.7s 3s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(10) .door.door-right {
+  animation: openDoorRight 0.7s 3s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(11) {
+  opacity: 1;
+  transition: opacity 0.5s 3.06s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(11) .door.door-left {
+  animation: openDoorLeft 0.7s 3.06s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(11) .door.door-right {
+  animation: openDoorRight 0.7s 3.06s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(12) {
+  opacity: 1;
+  transition: opacity 0.5s 3.12s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(12) .door.door-left {
+  animation: openDoorLeft 0.7s 3.12s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(12) .door.door-right {
+  animation: openDoorRight 0.7s 3.12s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(13) {
+  opacity: 1;
+  transition: opacity 0.5s 3.18s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(13) .door.door-left {
+  animation: openDoorLeft 0.7s 3.18s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(13) .door.door-right {
+  animation: openDoorRight 0.7s 3.18s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(14) {
+  opacity: 1;
+  transition: opacity 0.5s 3.24s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(14) .door.door-left {
+  animation: openDoorLeft 0.7s 3.24s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(14) .door.door-right {
+  animation: openDoorRight 0.7s 3.24s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(15) {
+  opacity: 1;
+  transition: opacity 0.5s 3.3s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(15) .door.door-left {
+  animation: openDoorLeft 0.7s 3.3s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(15) .door.door-right {
+  animation: openDoorRight 0.7s 3.3s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(16) {
+  opacity: 1;
+  transition: opacity 0.5s 3.36s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(16) .door.door-left {
+  animation: openDoorLeft 0.7s 3.36s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(16) .door.door-right {
+  animation: openDoorRight 0.7s 3.36s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(17) {
+  opacity: 1;
+  transition: opacity 0.5s 3.42s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(17) .door.door-left {
+  animation: openDoorLeft 0.7s 3.42s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(17) .door.door-right {
+  animation: openDoorRight 0.7s 3.42s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(18) {
+  opacity: 1;
+  transition: opacity 0.5s 3.48s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(18) .door.door-left {
+  animation: openDoorLeft 0.7s 3.48s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(18) .door.door-right {
+  animation: openDoorRight 0.7s 3.48s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(19) {
+  opacity: 1;
+  transition: opacity 0.5s 3.54s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(19) .door.door-left {
+  animation: openDoorLeft 0.7s 3.54s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(19) .door.door-right {
+  animation: openDoorRight 0.7s 3.54s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(20) {
+  opacity: 1;
+  transition: opacity 0.5s 3.6s ease-in-out;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(20) .door.door-left {
+  animation: openDoorLeft 0.7s 3.6s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-show .content-box .gallery-box .gallery-ele:nth-of-type(20) .door.door-right {
+  animation: openDoorRight 0.7s 3.6s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv.is-end .content-box .tit-box .en .word .char {
+  color: initial;
+  background: linear-gradient(180deg, white 0%, #222222 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+#fv.is-end .content-box .tit-box .en .word .char::before {
+  opacity: 0;
+}
+#fv.is-end .content-box .tit-box .en .word .char::after {
+  opacity: 0;
+}
+#fv.is-end .content-box .tit-box .tit {
+  color: #00a000;
+  transition: all 1s ease-in-out;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele {
+  border: solid 0.5px #555;
+  overflow: initial;
+  transition: border 1s ease-in-out;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele::before {
+  animation: shineLeft 2.8s linear infinite;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele:nth-of-type(2n)::before {
+  animation: shineLeft 2.8s 1.4s linear infinite reverse;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele::after {
+  animation: shineRight 2.8s linear infinite;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele:nth-of-type(2n)::after {
+  animation: shineRight 2.8s 1.4s linear infinite reverse;
+}
+#fv.is-end .content-box .gallery-box .gallery-ele .door {
+  display: none;
+}
 #fv .content-box {
   display: block;
   width: 100%;
@@ -101,44 +366,72 @@ body::-webkit-scrollbar {
 }
 #fv .content-box .tit-box .en {
   display: block;
+  opacity: 0;
+}
+#fv .content-box .tit-box .en .word .char {
+  display: inline-block;
   font-weight: 900;
   font-size: 95px;
   line-height: 1.05;
   font-family: "eurostile-extended", sans-serif;
   letter-spacing: 0.05em;
-  background: linear-gradient(180deg, white 0%, #222222 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  text-fill-color: transparent;
+  color: transparent;
+  position: relative;
+  transition: all 1s ease-in-out;
 }
 @media screen and (max-width: 1600px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: calc(6vw - 6px);
   }
 }
 @media screen and (max-width: 1000px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: calc(5.3vw + 10.7px);
   }
 }
 @media screen and (max-width: 700px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: calc(8vw - 8px);
   }
 }
 @media screen and (max-width: 500px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: 29px;
   }
 }
 @media screen and (max-width: 450px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: calc(5vw + 9px);
     letter-spacing: 0;
   }
 }
-#fv .content-box .tit-box .en::selection {
+#fv .content-box .tit-box .en .word .char::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #111;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(0 0, 70% 0, 30% 100%, 0 100%);
+}
+#fv .content-box .tit-box .en .word .char::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #000;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(70% 0, 100% 0, 100% 100%, 30% 100%);
+}
+#fv .content-box .tit-box .en .word .char::selection {
   color: #555;
 }
 #fv .content-box .tit-box .tit {
@@ -150,7 +443,10 @@ body::-webkit-scrollbar {
   line-height: 1;
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0.25em;
-  color: #00a000;
+  color: #D0D0D0;
+  transform: scale(0);
+  opacity: 0;
+  filter: blur(1em);
 }
 @media screen and (max-width: 1500px) {
   #fv .content-box .tit-box .tit {
@@ -184,6 +480,8 @@ body::-webkit-scrollbar {
   display: block;
   width: fit-content;
   margin: 60px auto 0;
+  position: relative;
+  overflow: hidden;
 }
 @media screen and (max-width: 1500px) {
   #fv .content-box .desc-box {
@@ -217,6 +515,26 @@ body::-webkit-scrollbar {
     width: calc(100vw - 80px);
   }
 }
+#fv .content-box .desc-box::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: "";
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: #222;
+}
+#fv .content-box .desc-box::after {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  content: "";
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: #222;
+}
 #fv .content-box .desc-box > p {
   display: block;
   font-weight: 400;
@@ -226,6 +544,7 @@ body::-webkit-scrollbar {
   letter-spacing: 0.05em;
   text-align: center;
   color: #fff;
+  opacity: 0;
   text-shadow: -1px -1px 4px rgba(0, 160, 0, 0.3), 1px -1px 4px rgba(0, 160, 0, 0.3), -1px 1px 4px rgba(0, 160, 0, 0.3), 1px 1px 4px rgba(0, 160, 0, 0.3);
 }
 @media screen and (max-width: 1200px) {
@@ -333,9 +652,11 @@ body::-webkit-scrollbar {
   flex-direction: column;
   padding: 10px 10px 30px;
   aspect-ratio: 1/1;
-  border: solid 0.5px #555;
+  border: solid 0.5px #222;
   border-radius: 15px;
+  opacity: 0;
   position: relative;
+  overflow: hidden;
 }
 @media screen and (min-width: 1150px) {
   #fv .content-box .gallery-box .gallery-ele {
@@ -403,16 +724,12 @@ body::-webkit-scrollbar {
   mask-composite: exclude;
   -webkit-mask-composite: xor;
   opacity: 0;
-  animation: shineLeft 2.8s linear infinite;
   transition: opacity 0.06s linear;
 }
 @media screen and (max-width: 600px) {
   #fv .content-box .gallery-box .gallery-ele::before {
     border-radius: 10px;
   }
-}
-#fv .content-box .gallery-box .gallery-ele:nth-of-type(2n)::before {
-  animation: shineLeft 2.8s 1.4s linear infinite reverse;
 }
 #fv .content-box .gallery-box .gallery-ele::after {
   position: absolute;
@@ -430,16 +747,12 @@ body::-webkit-scrollbar {
   mask-composite: exclude;
   -webkit-mask-composite: xor;
   opacity: 0;
-  animation: shineRight 2.8s linear infinite;
   transition: opacity 0.06s linear;
 }
 @media screen and (max-width: 600px) {
   #fv .content-box .gallery-box .gallery-ele::after {
     border-radius: 10px;
   }
-}
-#fv .content-box .gallery-box .gallery-ele:nth-of-type(2n)::after {
-  animation: shineRight 2.8s 1.4s linear infinite reverse;
 }
 #fv .content-box .gallery-box .gallery-ele .fig-box {
   display: block;
@@ -542,6 +855,25 @@ body::-webkit-scrollbar {
     font-size: 12px;
   }
 }
+#fv .content-box .gallery-box .gallery-ele .door {
+  position: absolute;
+  top: 0;
+  display: block;
+  width: 50%;
+  height: 100%;
+  background: #222;
+  z-index: 2;
+}
+#fv .content-box .gallery-box .gallery-ele .door.door-left {
+  left: 0;
+  transform-origin: left;
+  animation: openDoorLeft 1.5s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+#fv .content-box .gallery-box .gallery-ele .door.door-right {
+  right: 0;
+  transform-origin: right;
+  animation: openDoorRight 1.5s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
 
 @property --vv-shine-a {
   syntax: "<angle>";
@@ -557,6 +889,50 @@ body::-webkit-scrollbar {
   syntax: "<angle>";
   inherits: false;
   initial-value: 0deg;
+}
+@keyframes slashTopLoop {
+  0% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+}
+@keyframes slashBottomLoop {
+  0% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
 }
 @keyframes shineLeft {
   0% {
@@ -596,6 +972,22 @@ body::-webkit-scrollbar {
     --vv-shine-a: -45deg;
     --vv-shine-w: 24deg;
     opacity: 0;
+  }
+}
+@keyframes openDoorLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-120%);
+  }
+}
+@keyframes openDoorRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(120%);
   }
 }
 #test {

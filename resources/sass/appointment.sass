@@ -172,6 +172,108 @@ body::-webkit-scrollbar
 		padding: 90px 0 70px
 	+bp450
 		padding: 70px 0 70px
+	&.is-show
+		.content-box
+			.left-box
+				.en
+					opacity: 1.0
+					.word
+						.char
+							&::before
+								animation: slashTopLoop 8.0s calc(var(--char-index) * 0.07s + 1.0s) cubic-bezier(0.16, 1, 0.3, 1)
+							&::after
+								animation: slashBottomLoop 8.0s calc(var(--char-index) * 0.07s + 1.0s) cubic-bezier(0.16, 1, 0.3, 1)
+				.tit
+					transform: scale(1.0)
+					opacity: 1.0
+					filter: blur(0)
+					transition: all 0.5s 1.5s ease-in-out
+				.desc-box
+					opacity: 1.0
+					transition: all 0.4s 2.2s ease-in-out
+			.form-input-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: all 1.0s 2.0s ease-in-out
+			.landscape-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: all 1.0s 2.2s ease-in-out
+			.form-confirm-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: all 1.0s 2.2s ease-in-out
+	&.is-show.no-animation
+		.content-box
+			.left-box
+				.en
+					opacity: 1.0
+					.word
+						.char
+							transition: initial
+							&::before
+								animation: slashTopLoop 0.1s cubic-bezier(0.16, 1, 0.3, 1)
+							&::after
+								animation: slashBottomLoop 0.1s cubic-bezier(0.16, 1, 0.3, 1)
+				.tit
+					transform: scale(1.0)
+					opacity: 1.0
+					filter: blur(0)
+					transition: initial
+				.desc-box
+					opacity: 1.0
+					transition: initial
+			.form-input-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: initial
+			.landscape-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: initial
+			.form-confirm-box
+				opacity: 1.0
+				transform: translateY(0%)
+				transition: initial
+	&.is-end
+		.content-box
+			.left-box
+				.en
+					.word
+						.char
+							color: initial
+							background: linear-gradient(180deg, rgba(#fff, 1.0) 0%, rgba(#222, 1.0) 100%)
+							-webkit-background-clip: text
+							-webkit-text-fill-color: transparent
+							background-clip: text
+							text-fill-color: transparent
+							&::before
+								opacity: 0.0
+							&::after
+								opacity: 0.0
+				.tit
+					color: $base
+					transition: all 1.0s ease-in-out
+	&.no-animation
+		.content-box
+			.left-box
+				.en
+					.word
+						.char
+							color: initial
+							background: linear-gradient(180deg, rgba(#fff, 1.0) 0%, rgba(#222, 1.0) 100%)
+							-webkit-background-clip: text
+							-webkit-text-fill-color: transparent
+							background-clip: text
+							text-fill-color: transparent
+							transition: initial
+							&::before
+								opacity: 0.0
+							&::after
+								opacity: 0.0
+				.tit
+					color: $base
+					transition: initial
 	&.confirm
 		.content-box
 			display: flex
@@ -236,28 +338,54 @@ body::-webkit-scrollbar
 				margin: 0 auto 30px
 			.en
 				display: block
-				font-weight: 900
-				font-size: 95px
-				line-height: 1.0
-				font-family: $eurostile-extended
-				letter-spacing: 0.05em
-				background: linear-gradient(180deg, rgba(#fff, 1.0) 0%, rgba(#222, 1.0) 100%)
-				-webkit-background-clip: text
-				-webkit-text-fill-color: transparent
-				background-clip: text
-				text-fill-color: transparent
-				+bp1600
-					font-size: calc(0.06*100vw - 6px)
-				+bp1000
-					font-size: calc(0.053*100vw + 10.7px)
-				+bp700
-					font-size: calc(0.08*100vw - 8px)
-				+bp500
-					font-size: 29px
-				+bp450
-					font-size: calc(0.05*100vw + 5px)
-				&::selection
-					color: #555
+				opacity: 0.0
+				.word
+					.char
+						display: inline-block
+						font-weight: 900
+						font-size: 95px
+						line-height: 1.0
+						font-family: $eurostile-extended
+						letter-spacing: 0.05em
+						color: transparent
+						position: relative
+						transition: all 1.0s ease-in-out
+						+bp1600
+							font-size: calc(0.06*100vw - 6px)
+						+bp1000
+							font-size: calc(0.053*100vw + 10.7px)
+						+bp700
+							font-size: calc(0.08*100vw - 8px)
+						+bp500
+							font-size: 29px
+						+bp450
+							font-size: calc(0.05*100vw + 5px)
+						&::before
+							position: absolute
+							top: 0
+							left: 0
+							content: attr(data-char)
+							display: block
+							width: 100%
+							height: 100%
+							color: #e0e0e0
+							opacity: 0.0
+							visibility: visible !important
+							clip-path: polygon(0 0, 70% 0, 30% 100%, 0 100%)
+						&::after
+							position: absolute
+							top: 0
+							left: 0
+							content: attr(data-char)
+							display: block
+							width: 100%
+							height: 100%
+							color: #ddd
+							opacity: 0.0
+							visibility: visible !important
+							clip-path: polygon(70% 0, 100% 0, 100% 100%, 30% 100%)
+						&::selection
+							color: #555
 			.tit
 				display: block
 				width: fit-content
@@ -267,7 +395,10 @@ body::-webkit-scrollbar
 				line-height: 1.0
 				font-family: $noto-sans
 				letter-spacing: 0.25em
-				color: $base
+				color: #333
+				transform: scale(0.0)
+				opacity: 0.0
+				filter: blur(1.0em)
 				+bp1500
 					margin-top: 35px
 					font-size: 20px
@@ -285,6 +416,7 @@ body::-webkit-scrollbar
 				display: block
 				width: fit-content
 				margin-top: 60px
+				opacity: 0.0
 				+bp1500
 					margin-top: 50px
 				+bp1300
@@ -315,6 +447,8 @@ body::-webkit-scrollbar
 		.form-input-box
 			display: block
 			width: 600px
+			opacity: 0.0
+			transform: translateY(2%)
 			z-index: 10
 			+bp1500
 				width: 550px
@@ -698,6 +832,8 @@ body::-webkit-scrollbar
 			border-radius: 15px
 			z-index: 2
 			position: relative
+			opacity: 0.0
+			transform: translateY(2%)
 			overflow: hidden
 			+bp1200
 				width: 320px
@@ -746,6 +882,8 @@ body::-webkit-scrollbar
 		.form-confirm-box
 			display: block
 			width: 600px
+			opacity: 0.0
+			transform: translateY(2%)
 			z-index: 10
 			+bp1500
 				width: 550px
@@ -1057,6 +1195,40 @@ body::-webkit-scrollbar
 				width: 280px
 			+bp450
 				width: 250px
+@keyframes slashTopLoop
+	0%
+		transform: translate(-20%, -60%)
+		filter: blur(10px)
+		opacity: 0.0
+	7%
+		transform: translate(0, 0)
+		filter: blur(0)
+		opacity: 1.0
+	70%
+		transform: translate(0, 0)
+		filter: blur(0)
+		opacity: 1.0
+	80%, 100%
+		transform: translate(-20%, -60%)
+		filter: blur(10px)
+		opacity: 0.0
+@keyframes slashBottomLoop
+	0%
+		transform: translate(20%, 60%)
+		filter: blur(10px)
+		opacity: 0.0
+	7%
+		transform: translate(0, 0)
+		filter: blur(0)
+		opacity: 1.0
+	70%
+		transform: translate(0, 0)
+		filter: blur(0)
+		opacity: 1.0
+	80%, 100%
+		transform: translate(20%, 60%)
+		filter: blur(10px)
+		opacity: 0.0
 @keyframes slidePrev
 	0%
 		opacity: 0.0

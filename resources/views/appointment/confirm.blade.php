@@ -25,10 +25,10 @@
 
 
 @section('content')
-    <section id="fv" class="confirm">
+    <section id="fv" class="confirm {{ $errors->any() ? 'no-animation' : '' }}">
         <div class="content-box">
             <div class="left-box">
-                <p class="en">APPOINTMENT</p>
+                <p class="en" data-splitting>APPOINTMENT</p>
                 <h1 class="tit">ご予約</h1>
                 <div class="desc-box">
                     <p>入力内容をご確認の上「 送信する 」ボタンを押してください。</p>

@@ -19,6 +19,10 @@ resizeObserver.observe(document.body);
 $(window).on('load', function() {
 	ScrollTrigger.refresh();
 	Splitting();
+	$('#fv').addClass("is-show");
+	setTimeout(function() {
+		$('#fv').addClass("is-end");
+	}, 3500);
 });
 
 

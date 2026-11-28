@@ -28,8 +28,8 @@
     <section id="fv">
         <div class="content-box">
             <div class="tit-box">
-                <p class="en">PURCHASED</p>
-                <p class="en">ITEMS GALLERY</p>
+                <p class="en" data-splitting>PURCHASED</p>
+                <p class="en" data-splitting>ITEMS GALLERY</p>
                 <h1 class="tit">買取実績</h1>
             </div>
             <div class="desc-box">
@@ -48,6 +48,8 @@
                             <time class="time">2026.1.31</time>
                         </div>
                     </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
@@ -60,6 +62,8 @@
                             <time class="time">2026.1.31</time>
                         </div>
                     </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
@@ -72,6 +76,8 @@
                             <time class="time">2026.1.31</time>
                         </div>
                     </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
@@ -84,6 +90,8 @@
                             <time class="time">2026.1.31</time>
                         </div>
                     </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
                 </div>
             </div>
         </div>
