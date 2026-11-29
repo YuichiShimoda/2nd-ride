@@ -528,7 +528,7 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 450px) {
   #fv .content-box .desc-box {
     width: calc(100vw - 80px);
-    margin: 13vh auto 0;
+    margin: 10vh auto 0;
   }
 }
 #fv .content-box .desc-box::before {
