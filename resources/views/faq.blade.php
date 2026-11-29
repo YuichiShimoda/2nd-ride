@@ -27,7 +27,7 @@
 @section('content')
     <section id="title">
         <div class="content-box">
-            <p class="en">FAQ</p>
+            <p class="en" data-splitting>FAQ</p>
             <h1 class="tit">よくある質問</h1>
         </div>
         <img class="left-shage lazyload" data-src="{{ asset('/image/faq/left-shape.svg') }}" alt="シェイプ">

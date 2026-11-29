@@ -36,6 +36,9 @@ body::-webkit-scrollbar {
   background-size: cover;
   background-position: top center;
   position: relative;
+  transform-style: preserve-3d;
+  perspective: 200px;
+  will-change: transform;
 }
 @media screen and (max-width: 1500px) {
   #title {
@@ -66,6 +69,47 @@ body::-webkit-scrollbar {
     background-position: top center;
   }
 }
+#title.is-show .content-box .en {
+  opacity: 1;
+}
+#title.is-show .content-box .en .word .char::before {
+  animation: slashTopLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#title.is-show .content-box .en .word .char::after {
+  animation: slashBottomLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#title.is-show .content-box .tit {
+  transform: scale(1);
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.5s 1.5s ease-in-out;
+}
+#title.is-end .content-box .en .word .char {
+  color: initial;
+  background: linear-gradient(180deg, white 0%, #222222 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+#title.is-end .content-box .en .word .char::before {
+  opacity: 0;
+}
+#title.is-end .content-box .en .word .char::after {
+  opacity: 0;
+}
+#title.is-end .content-box .tit {
+  color: #00a000;
+  transition: all 1s ease-in-out;
+}
+#title.is-end .left-shage {
+  opacity: 1;
+  transform: scale(1) translateZ(0);
+}
+#title.is-end .right-shage {
+  opacity: 1;
+  transform: scale(1) translateZ(0);
+}
 #title .content-box {
   display: block;
   width: fit-content;
@@ -73,59 +117,86 @@ body::-webkit-scrollbar {
 }
 #title .content-box .en {
   display: block;
+  opacity: 0;
+}
+#title .content-box .en .word .char {
+  display: inline-block;
   font-weight: 900;
   font-size: 95px;
   line-height: 1;
   font-family: "eurostile-extended", sans-serif;
   letter-spacing: 0.2em;
-  background: linear-gradient(180deg, white 0%, #222222 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  text-fill-color: transparent;
-  text-align: center;
+  color: transparent;
+  position: relative;
+  transition: all 1s ease-in-out;
 }
 @media screen and (max-width: 1600px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: calc(6vw - 6px);
   }
 }
 @media screen and (max-width: 1000px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: calc(5.3vw + 10.7px);
   }
 }
 @media screen and (max-width: 700px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 48px;
   }
 }
 @media screen and (max-width: 500px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 40px;
   }
 }
 @media screen and (max-width: 450px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 36px;
   }
 }
 @media screen and (max-width: 420px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 34px;
   }
 }
 @media screen and (max-width: 400px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 32px;
   }
 }
 @media screen and (max-width: 380px) {
-  #title .content-box .en {
+  #title .content-box .en .word .char {
     font-size: 30px;
   }
 }
-#title .content-box .en::selection {
+#title .content-box .en .word .char::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #111;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(0 0, 70% 0, 30% 100%, 0 100%);
+}
+#title .content-box .en .word .char::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #000;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(70% 0, 100% 0, 100% 100%, 30% 100%);
+}
+#title .content-box .en .word .char::selection {
   color: #555;
 }
 #title .content-box .tit {
@@ -138,7 +209,10 @@ body::-webkit-scrollbar {
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0.25em;
   text-align: center;
-  color: #00a000;
+  color: #D0D0D0;
+  transform: scale(0);
+  opacity: 0;
+  filter: blur(1em);
 }
 @media screen and (max-width: 1500px) {
   #title .content-box .tit {
@@ -188,6 +262,7 @@ body::-webkit-scrollbar {
   height: 100%;
   object-fit: contain;
   object-position: center;
+  pointer-events: none;
 }
 @media screen and (max-width: 450px) {
   #title .left-shage {
@@ -195,6 +270,10 @@ body::-webkit-scrollbar {
     width: 30vw;
     object-fit: cover;
     object-position: top left;
+    opacity: 0;
+    transform-origin: top left;
+    transform: scale(1.2) translateZ(70px);
+    transition: all 0.4s 0.3s ease-in-out;
   }
 }
 #title .right-shage {
@@ -206,6 +285,7 @@ body::-webkit-scrollbar {
   height: 100%;
   object-fit: contain;
   object-position: center;
+  pointer-events: none;
 }
 @media screen and (max-width: 450px) {
   #title .right-shage {
@@ -213,9 +293,57 @@ body::-webkit-scrollbar {
     width: 30vw;
     object-fit: cover;
     object-position: bottom right;
+    opacity: 0;
+    transform-origin: bottom right;
+    transform: scale(1.2) translateZ(70px);
+    transition: all 0.4s 0.3s ease-in-out;
   }
 }
 
+@keyframes slashTopLoop {
+  0% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+}
+@keyframes slashBottomLoop {
+  0% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+}
 #faq {
   display: block;
   width: 100%;
@@ -270,10 +398,27 @@ body::-webkit-scrollbar {
     padding: 70px 0 90px;
   }
 }
+#faq.is-show .desc-box::before {
+  left: -100%;
+  transition: all 1.5s 1.7s ease-in-out;
+}
+#faq.is-show .desc-box::after {
+  right: -100%;
+  transition: all 1.5s 1.9s ease-in-out;
+}
+#faq.is-show .desc-box > p {
+  opacity: 1;
+  transition: all 1.2s 1.9s ease-in-out;
+}
+#faq.is-show .fax-box {
+  opacity: 1;
+  filter: blur(0);
+}
 #faq .desc-box {
   display: block;
   width: 800px;
   margin: 0 auto;
+  position: relative;
 }
 @media screen and (max-width: 1400px) {
   #faq .desc-box {
@@ -315,6 +460,26 @@ body::-webkit-scrollbar {
     width: calc(100vw - 100px);
   }
 }
+#faq .desc-box::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: "";
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: #fff;
+}
+#faq .desc-box::after {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  content: "";
+  display: block;
+  width: 100%;
+  height: 50%;
+  background: #fff;
+}
 #faq .desc-box > p {
   display: block;
   font-weight: 400;
@@ -324,6 +489,7 @@ body::-webkit-scrollbar {
   letter-spacing: 0.05em;
   text-align: center;
   color: #777;
+  opacity: 0;
 }
 @media screen and (max-width: 600px) {
   #faq .desc-box > p {
@@ -335,6 +501,9 @@ body::-webkit-scrollbar {
   display: block;
   width: 1080px;
   margin: 100px auto 0;
+  opacity: 0;
+  filter: blur(10vw);
+  transition: all 2s 1.7s ease-in-out;
 }
 @media screen and (max-width: 1600px) {
   #faq .fax-box {
@@ -432,6 +601,9 @@ body::-webkit-scrollbar {
     padding: 35px 15px 12px;
   }
 }
+#faq .fax-box .faq-ele .each-q:hover .question-box .triangle {
+  transform: rotate(-90deg);
+}
 #faq .fax-box .faq-ele .each-q .question-box {
   display: flex;
   justify-content: flex-start;
@@ -446,6 +618,7 @@ body::-webkit-scrollbar {
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0;
   color: #555;
+  transition: all 0.5s ease-in-out;
 }
 @media screen and (max-width: 1000px) {
   #faq .fax-box .faq-ele .each-q .question-box .triangle {
