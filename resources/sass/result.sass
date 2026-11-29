@@ -251,9 +251,9 @@ body::-webkit-scrollbar
 		+bp500
 			padding: 90px 0 100px
 		+bp450
-			padding: 70px 0 90px
+			padding: 20vh 0 90px
 		+bp420
-			padding: 70px 0 80px
+			padding: 20vh 0 80px
 		.tit-box
 			display: flex
 			justify-content: flex-start
@@ -264,8 +264,15 @@ body::-webkit-scrollbar
 			z-index: 10
 			position: relative
 			.en
-				display: block
 				opacity: 0.0
+				&.pc
+					display: block
+					+bp450
+						display: none
+				&.sp
+					display: none
+					+bp450
+						display: block
 				.word
 					.char
 						display: inline-block
@@ -286,7 +293,7 @@ body::-webkit-scrollbar
 						+bp500
 							font-size: 29px
 						+bp450
-							font-size: calc(0.05*100vw + 9px)
+							font-size: calc(0.1*100vw - 4px)
 							letter-spacing: 0
 						&::before
 							position: absolute
@@ -360,6 +367,7 @@ body::-webkit-scrollbar
 				margin: 20px auto 0
 			+bp450
 				width: calc(100vw - 80px)
+				margin: 13vh auto 0
 			&::before
 				position: absolute
 				top: 0

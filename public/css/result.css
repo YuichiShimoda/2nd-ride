@@ -346,12 +346,12 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv .content-box {
-    padding: 70px 0 90px;
+    padding: 20vh 0 90px;
   }
 }
 @media screen and (max-width: 420px) {
   #fv .content-box {
-    padding: 70px 0 80px;
+    padding: 20vh 0 80px;
   }
 }
 #fv .content-box .tit-box {
@@ -365,8 +365,23 @@ body::-webkit-scrollbar {
   position: relative;
 }
 #fv .content-box .tit-box .en {
-  display: block;
   opacity: 0;
+}
+#fv .content-box .tit-box .en.pc {
+  display: block;
+}
+@media screen and (max-width: 450px) {
+  #fv .content-box .tit-box .en.pc {
+    display: none;
+  }
+}
+#fv .content-box .tit-box .en.sp {
+  display: none;
+}
+@media screen and (max-width: 450px) {
+  #fv .content-box .tit-box .en.sp {
+    display: block;
+  }
 }
 #fv .content-box .tit-box .en .word .char {
   display: inline-block;
@@ -401,7 +416,7 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv .content-box .tit-box .en .word .char {
-    font-size: calc(5vw + 9px);
+    font-size: calc(10vw - 4px);
     letter-spacing: 0;
   }
 }
@@ -513,6 +528,7 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 450px) {
   #fv .content-box .desc-box {
     width: calc(100vw - 80px);
+    margin: 13vh auto 0;
   }
 }
 #fv .content-box .desc-box::before {

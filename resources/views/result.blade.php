@@ -29,7 +29,9 @@
         <div class="content-box">
             <div class="tit-box">
                 <p class="en" data-splitting>PURCHASED</p>
-                <p class="en" data-splitting>ITEMS GALLERY</p>
+                <p class="en pc" data-splitting>ITEMS GALLERY</p>
+                <p class="en sp" data-splitting>ITEMS</p>
+                <p class="en sp" data-splitting>GALLERY</p>
                 <h1 class="tit">買取実績</h1>
             </div>
             <div class="desc-box">
