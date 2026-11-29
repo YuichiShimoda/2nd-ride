@@ -29,7 +29,7 @@
         <div class="content-box">
             <div class="tit-box">
                 <h1 class="tit">プロフィール</h1>
-                <p class="en">PROFILE</p>
+                <p class="en" data-splitting>PROFILE</p>
             </div>
         </div>
     </section>
@@ -38,9 +38,9 @@
 
     <section id="intro">
         <div class="head-box">
-            <h2 class="head">人と未来の<span class="yellow">可能性</span>を信じ</h2>
-            <h2 class="head">新たな価値を創造する</h2>
-            <h2 class="head">挑戦の先に次の時代を<span class="yellow">切り拓く</span></h2>
+            <h2 class="head" data-splitting>人と未来の<span class="yellow">可能性</span>を信じ</h2>
+            <h2 class="head" data-splitting>新たな価値を創造する</h2>
+            <h2 class="head" data-splitting>挑戦の先に次の時代を<span class="yellow">切り拓く</span></h2>
         </div>
         <div class="content-box">
             <div class="desc-box">

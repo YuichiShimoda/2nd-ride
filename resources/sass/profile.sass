@@ -143,6 +143,8 @@ body::-webkit-scrollbar
 	background: url("../image/profile/fv.webp")
 	background-size: cover
 	background-position: center center
+	clip-path: polygon(-50% 0%,0% 0%,-50% 100%,-100% 100%)
+	transition: all 0.3s ease-in-out
 	+bp1400
 		background-position: left top
 	+bp1200
@@ -153,6 +155,27 @@ body::-webkit-scrollbar
 		background-position: 35% top
 	+bp450
 		height: 60vh
+	&.is-show
+		clip-path: polygon(0% 0%,150% 0%,100% 100%,-50% 100%)
+		.content-box
+			.tit-box
+				.tit
+					opacity: 1.0
+					transition: all 0.8s 0.3s ease-in-out
+	&.is-end
+		.content-box
+			.tit-box
+				.en
+					.word
+						.char
+							color: initial
+							background: linear-gradient(180deg, rgba(#fff, 1.0) 0%, rgba(#ccc, 1.0) 100%)
+							-webkit-background-clip: text
+							-webkit-text-fill-color: transparent
+							background-clip: text
+							text-fill-color: transparent
+							transform: translateX(0)
+							opacity: 1.0
 	.content-box
 		display: block
 		width: 100%
@@ -179,6 +202,7 @@ body::-webkit-scrollbar
 				font-family: $noto-sans
 				letter-spacing: 0.25em
 				color: $base
+				opacity: 0.0
 				+bp1400
 					font-size: 22px
 				+bp1000
@@ -194,30 +218,33 @@ body::-webkit-scrollbar
 				+bp420
 					font-size: 18px
 			.en
-				display: block
-				margin-top: 5px
-				font-weight: 900
-				font-size: calc(0.04*100vw + 84px)
-				line-height: 1.00
-				font-family: $eurostile-extended
-				letter-spacing: 0.05em
-				background: linear-gradient(180deg, rgba(#fff, 1.0) 0%, rgba(#ccc, 1.0) 100%)
-				-webkit-background-clip: text
-				-webkit-text-fill-color: transparent
-				background-clip: text
-				text-fill-color: transparent
-				+bp1400
-					margin-top: 0
-				+bp1200
-					font-size: calc(0.075*100vw + 30px)
-				+bp1000
-					margin-top: 5px
-					font-size: calc(0.067*100vw + 29.3px)
-				+bp550
-					margin-top: 8px
-					font-size: calc(0.2*100vw - 34px)
-				&::selection
-					color: #555
+				.word
+					.char
+						display: inline-block
+						margin-top: 5px
+						font-weight: 900
+						font-size: calc(0.04*100vw + 84px)
+						line-height: 1.00
+						font-family: $eurostile-extended
+						letter-spacing: 0.05em
+						color: #fff
+						transform: translateX(-0.5em)
+						opacity: 0.0
+						transition: all calc(0.3s + var(--char-index) * 0.1s) ease-in-out
+						will-change: transform
+						position: relative
+						+bp1400
+							margin-top: 0
+						+bp1200
+							font-size: calc(0.075*100vw + 30px)
+						+bp1000
+							margin-top: 5px
+							font-size: calc(0.067*100vw + 29.3px)
+						+bp550
+							margin-top: 8px
+							font-size: calc(0.2*100vw - 34px)
+						&::selection
+							color: #555
 
 
 
@@ -245,6 +272,52 @@ body::-webkit-scrollbar
 	display: block
 	width: 100%
 	position: relative
+	&.is-show
+		.head-box
+			.head
+				clip-path: polygon(0% 0%,100% 0%,100% 100%,0% 100%)
+				transition: clip-path 0.2s ease-in-out
+				&:nth-of-type(1)
+					transition-delay: 0.5s
+					.word
+						.char
+							transition-delay: calc(0.5s + var(--char-index) * 0.03s)
+					.yellow
+						.word
+							.char
+								transition-delay: calc(0.5s + var(--char-index) * 0.03s)
+				&:nth-of-type(2)
+					transition-delay: 0.65s
+					.word
+						.char
+							transition-delay: calc(0.8s + var(--char-index) * 0.03s)
+				&:nth-of-type(3)
+					transition-delay: 0.8s
+					.word
+						.char
+							transition-delay: calc(0.5s + var(--char-index) * 0.03s)
+					.yellow
+						.word
+							.char
+								transition-delay: calc(0.5s + var(--char-index) * 0.03s)
+				.word
+					.char
+						transform: scale(1.0)
+						opacity: 1.0
+						filter: blur(0)
+						transition: all 0.3s ease-in-out
+				.yellow
+					.word
+						.char
+							transform: scale(1.0)
+							opacity: 1.0
+							filter: blur(0)
+							transition: all 0.3s ease-in-out
+		.content-box
+			.desc-box
+				opacity: 1.0
+				filter: blur(0)
+				transition: all 1.0s 1.0s ease-in-out
 	.head-box
 		position: absolute
 		left: 0
@@ -284,14 +357,25 @@ body::-webkit-scrollbar
 			width: fit-content
 			padding: 0.3em 0.5em 0.3em 0.5em
 			background: #000
-			font-weight: 700
 			font-size: 47px
-			line-height: 1.0
-			font-family: $noto-sans
-			letter-spacing: 0.05em
-			color: #fff
+			clip-path: polygon(0% 0%,0% 0%,0% 100%,0% 100%)
+			+bp1400
+				font-size: 40px
+			+bp1200
+				font-size: 36px
+			+bp1000
+				font-size: 40px
+			+bp900
+				font-size: 34px
+			+bp800
+				font-size: 30px
+			+bp600
+				font-size: 26px
+			+bp500
+				font-size: 24px
 			+bp450
 				padding: 0.5em 0.5em 0.5em 0.5em
+				font-size: calc(0.05*100vw + 0px)
 			&:nth-of-type(1)
 				padding: 0.3em 0.1em 0.3em 0.5em
 				+bp1000
@@ -309,49 +393,66 @@ body::-webkit-scrollbar
 				margin-top: 0.5em
 				+bp1000
 					margin-top: 0.3em
-			+bp1400
-				font-size: 40px
-			+bp1200
-				font-size: 36px
-			+bp1000
-				font-size: 40px
-			+bp900
-				font-size: 34px
-			+bp800
-				font-size: 30px
-			+bp600
-				font-size: 26px
-			+bp500
-				font-size: 24px
-			+bp450
-				font-size: calc(0.05*100vw + 0px)
-				white-space: nowrap
-			&::selection
-				color: #555
+			.word
+				.char
+					display: inline-block
+					font-weight: 700
+					font-size: 47px
+					line-height: 1.0
+					font-family: $noto-sans
+					letter-spacing: 0.05em
+					color: #fff
+					transform: scale(1.5)
+					opacity: 0.0
+					filter: blur(2.0em)
+					+bp1400
+						font-size: 40px
+					+bp1200
+						font-size: 36px
+					+bp1000
+						font-size: 40px
+					+bp900
+						font-size: 34px
+					+bp800
+						font-size: 30px
+					+bp600
+						font-size: 26px
+					+bp500
+						font-size: 24px
+					+bp450
+						font-size: calc(0.05*100vw + 0px)
+						white-space: nowrap
+					&::selection
+						color: #555
 			.yellow
-				display: inline
-				font-weight: 900
-				font-size: 47px
-				line-height: 1.0
-				font-family: $noto-sans
-				letter-spacing: 0.05em
-				color: #FFFF00
-				+bp1400
-					font-size: 40px
-				+bp1200
-					font-size: 36px
-				+bp1000
-					font-size: 40px
-				+bp900
-					font-size: 34px
-				+bp800
-					font-size: 30px
-				+bp600
-					font-size: 26px
-				+bp500
-					font-size: 24px
-				+bp450
-					font-size: calc(0.05*100vw + 0px)
+				.word
+					.char
+						display: inline
+						font-weight: 900
+						font-size: 47px
+						line-height: 1.0
+						font-family: $noto-sans
+						letter-spacing: 0.05em
+						color: #FFFF00
+						transform: scale(1.5)
+						opacity: 0.0
+						filter: blur(2.0em)
+						+bp1400
+							font-size: 40px
+						+bp1200
+							font-size: 36px
+						+bp1000
+							font-size: 40px
+						+bp900
+							font-size: 34px
+						+bp800
+							font-size: 30px
+						+bp600
+							font-size: 26px
+						+bp500
+							font-size: 24px
+						+bp450
+							font-size: calc(0.05*100vw + 0px)
 	.content-box
 		display: block
 		width: 100%
@@ -381,6 +482,8 @@ body::-webkit-scrollbar
 			display: block
 			width: 1100px
 			margin: 0 auto
+			opacity: 0.0
+			filter: blur(10px)
 			+bp1400
 				width: 940px
 			+bp1200

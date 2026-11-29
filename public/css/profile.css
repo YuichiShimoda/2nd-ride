@@ -34,6 +34,8 @@ body::-webkit-scrollbar {
   background: url("../image/profile/fv.webp");
   background-size: cover;
   background-position: center center;
+  clip-path: polygon(-50% 0%, 0% 0%, -50% 100%, -100% 100%);
+  transition: all 0.3s ease-in-out;
 }
 @media screen and (max-width: 1400px) {
   #fv {
@@ -59,6 +61,23 @@ body::-webkit-scrollbar {
   #fv {
     height: 60vh;
   }
+}
+#fv.is-show {
+  clip-path: polygon(0% 0%, 150% 0%, 100% 100%, -50% 100%);
+}
+#fv.is-show .content-box .tit-box .tit {
+  opacity: 1;
+  transition: all 0.8s 0.3s ease-in-out;
+}
+#fv.is-end .content-box .tit-box .en .word .char {
+  color: initial;
+  background: linear-gradient(180deg, white 0%, #cccccc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  transform: translateX(0);
+  opacity: 1;
 }
 #fv .content-box {
   display: block;
@@ -94,6 +113,7 @@ body::-webkit-scrollbar {
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0.25em;
   color: #00a000;
+  opacity: 0;
 }
 @media screen and (max-width: 1400px) {
   #fv .content-box .tit-box .tit {
@@ -127,43 +147,44 @@ body::-webkit-scrollbar {
     font-size: 18px;
   }
 }
-#fv .content-box .tit-box .en {
-  display: block;
+#fv .content-box .tit-box .en .word .char {
+  display: inline-block;
   margin-top: 5px;
   font-weight: 900;
   font-size: calc(4vw + 84px);
   line-height: 1;
   font-family: "eurostile-extended", sans-serif;
   letter-spacing: 0.05em;
-  background: linear-gradient(180deg, white 0%, #cccccc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  text-fill-color: transparent;
+  color: #fff;
+  transform: translateX(-0.5em);
+  opacity: 0;
+  transition: all calc(0.3s + var(--char-index) * 0.1s) ease-in-out;
+  will-change: transform;
+  position: relative;
 }
 @media screen and (max-width: 1400px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     margin-top: 0;
   }
 }
 @media screen and (max-width: 1200px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     font-size: calc(7.5vw + 30px);
   }
 }
 @media screen and (max-width: 1000px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     margin-top: 5px;
     font-size: calc(6.7vw + 29.3px);
   }
 }
 @media screen and (max-width: 550px) {
-  #fv .content-box .tit-box .en {
+  #fv .content-box .tit-box .en .word .char {
     margin-top: 8px;
     font-size: calc(20vw - 34px);
   }
 }
-#fv .content-box .tit-box .en::selection {
+#fv .content-box .tit-box .en .word .char::selection {
   color: #555;
 }
 
@@ -171,6 +192,51 @@ body::-webkit-scrollbar {
   display: block;
   width: 100%;
   position: relative;
+}
+#intro.is-show .head-box .head {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transition: clip-path 0.2s ease-in-out;
+}
+#intro.is-show .head-box .head:nth-of-type(1) {
+  transition-delay: 0.5s;
+}
+#intro.is-show .head-box .head:nth-of-type(1) .word .char {
+  transition-delay: calc(0.5s + var(--char-index) * 0.03s);
+}
+#intro.is-show .head-box .head:nth-of-type(1) .yellow .word .char {
+  transition-delay: calc(0.5s + var(--char-index) * 0.03s);
+}
+#intro.is-show .head-box .head:nth-of-type(2) {
+  transition-delay: 0.65s;
+}
+#intro.is-show .head-box .head:nth-of-type(2) .word .char {
+  transition-delay: calc(0.8s + var(--char-index) * 0.03s);
+}
+#intro.is-show .head-box .head:nth-of-type(3) {
+  transition-delay: 0.8s;
+}
+#intro.is-show .head-box .head:nth-of-type(3) .word .char {
+  transition-delay: calc(0.5s + var(--char-index) * 0.03s);
+}
+#intro.is-show .head-box .head:nth-of-type(3) .yellow .word .char {
+  transition-delay: calc(0.5s + var(--char-index) * 0.03s);
+}
+#intro.is-show .head-box .head .word .char {
+  transform: scale(1);
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.3s ease-in-out;
+}
+#intro.is-show .head-box .head .yellow .word .char {
+  transform: scale(1);
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.3s ease-in-out;
+}
+#intro.is-show .content-box .desc-box {
+  opacity: 1;
+  filter: blur(0);
+  transition: all 1s 1s ease-in-out;
 }
 #intro .head-box {
   position: absolute;
@@ -233,16 +299,48 @@ body::-webkit-scrollbar {
   width: fit-content;
   padding: 0.3em 0.5em 0.3em 0.5em;
   background: #000;
-  font-weight: 700;
   font-size: 47px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #fff;
+  clip-path: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
+}
+@media screen and (max-width: 1400px) {
+  #intro .head-box .head {
+    font-size: 40px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  #intro .head-box .head {
+    font-size: 36px;
+  }
+}
+@media screen and (max-width: 1000px) {
+  #intro .head-box .head {
+    font-size: 40px;
+  }
+}
+@media screen and (max-width: 900px) {
+  #intro .head-box .head {
+    font-size: 34px;
+  }
+}
+@media screen and (max-width: 800px) {
+  #intro .head-box .head {
+    font-size: 30px;
+  }
+}
+@media screen and (max-width: 600px) {
+  #intro .head-box .head {
+    font-size: 26px;
+  }
+}
+@media screen and (max-width: 500px) {
+  #intro .head-box .head {
+    font-size: 24px;
+  }
 }
 @media screen and (max-width: 450px) {
   #intro .head-box .head {
     padding: 0.5em 0.5em 0.5em 0.5em;
+    font-size: calc(5vw + 0px);
   }
 }
 #intro .head-box .head:nth-of-type(1) {
@@ -280,51 +378,63 @@ body::-webkit-scrollbar {
     margin-top: 0.3em;
   }
 }
+#intro .head-box .head .word .char {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 47px;
+  line-height: 1;
+  font-family: "Noto Sans JP", sans-serif;
+  letter-spacing: 0.05em;
+  color: #fff;
+  transform: scale(1.5);
+  opacity: 0;
+  filter: blur(2em);
+}
 @media screen and (max-width: 1400px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 40px;
   }
 }
 @media screen and (max-width: 1200px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 36px;
   }
 }
 @media screen and (max-width: 1000px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 40px;
   }
 }
 @media screen and (max-width: 900px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 34px;
   }
 }
 @media screen and (max-width: 800px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 30px;
   }
 }
 @media screen and (max-width: 600px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 26px;
   }
 }
 @media screen and (max-width: 500px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: 24px;
   }
 }
 @media screen and (max-width: 450px) {
-  #intro .head-box .head {
+  #intro .head-box .head .word .char {
     font-size: calc(5vw + 0px);
     white-space: nowrap;
   }
 }
-#intro .head-box .head::selection {
+#intro .head-box .head .word .char::selection {
   color: #555;
 }
-#intro .head-box .head .yellow {
+#intro .head-box .head .yellow .word .char {
   display: inline;
   font-weight: 900;
   font-size: 47px;
@@ -332,44 +442,47 @@ body::-webkit-scrollbar {
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0.05em;
   color: #FFFF00;
+  transform: scale(1.5);
+  opacity: 0;
+  filter: blur(2em);
 }
 @media screen and (max-width: 1400px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 40px;
   }
 }
 @media screen and (max-width: 1200px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 36px;
   }
 }
 @media screen and (max-width: 1000px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 40px;
   }
 }
 @media screen and (max-width: 900px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 34px;
   }
 }
 @media screen and (max-width: 800px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 30px;
   }
 }
 @media screen and (max-width: 600px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 26px;
   }
 }
 @media screen and (max-width: 500px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: 24px;
   }
 }
 @media screen and (max-width: 450px) {
-  #intro .head-box .head .yellow {
+  #intro .head-box .head .yellow .word .char {
     font-size: calc(5vw + 0px);
   }
 }
@@ -433,6 +546,8 @@ body::-webkit-scrollbar {
   display: block;
   width: 1100px;
   margin: 0 auto;
+  opacity: 0;
+  filter: blur(10px);
 }
 @media screen and (max-width: 1400px) {
   #intro .content-box .desc-box {

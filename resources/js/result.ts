@@ -22,7 +22,7 @@ $(window).on('load', function() {
 	$('#fv').addClass("is-show");
 	setTimeout(function() {
 		$('#fv').addClass("is-end");
-	}, 3500);
+	}, 300);
 });
 
 
