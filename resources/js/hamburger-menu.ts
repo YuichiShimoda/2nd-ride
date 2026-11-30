@@ -9,6 +9,11 @@ $('.ham-box').on('click', function() {
 	$video.show();
 
 	if (videoElement) {
+        const videoSrc = videoElement.dataset.src;
+        if (!videoElement.src && videoSrc) {
+            videoElement.src = videoSrc;
+            videoElement.load();
+        }
 		videoElement.currentTime = 0;
 		videoElement.play().catch(error => {
 			console.warn('動画の再生に失敗しました:', error);

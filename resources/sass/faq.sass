@@ -441,14 +441,10 @@ body::-webkit-scrollbar
 		+bp1200
 			width: calc(100vw - 400px)
 		+bp1100
-			width: calc(100vw - 300px)
-		+bp800
-			width: calc(100vw - 240px)
+			width: calc(100vw - 200px)
 		+bp700
-			width: calc(100vw - 180px)
+			width: calc(100vw - 160px)
 		+bp600
-			width: calc(100vw - 140px)
-		+bp450
 			width: calc(100vw - 120px)
 		+bp400
 			width: calc(100vw - 100px)
@@ -480,9 +476,10 @@ body::-webkit-scrollbar
 			text-align: center
 			color: #777
 			opacity: 0.0
+			+bp700
+				text-align: left
 			+bp600
 				font-size: 13px
-				text-align: left
 	.fax-box
 		display: block
 		width: 1080px
@@ -551,10 +548,11 @@ body::-webkit-scrollbar
 				.question-box
 					display: flex
 					justify-content: flex-start
-					align-items: center
+					align-items: flex-start
 					width: 100%
 					.triangle
 						display: block
+						margin-top: 0.2em
 						font-weight: 400
 						font-size: 15px
 						line-height: 1.5
@@ -564,6 +562,8 @@ body::-webkit-scrollbar
 						transition: all 0.5s ease-in-out
 						+bp1000
 							font-size: 13px
+						+bp500
+							margin-top: 0.05em
 					.tit
 						display: block
 						margin-left: 15px

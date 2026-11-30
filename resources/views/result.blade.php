@@ -35,19 +35,19 @@
                 <h1 class="tit">買取実績</h1>
             </div>
             <div class="desc-box">
-                <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-                <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+                <p>セカンド・ライドでは生活用品からブランド品まで、幅広く買取をおこなっています。</p>
+                <p>多岐にわたる買取実績の中から特に珍しい品を厳選し、ご紹介します。</p>
             </div>
             <div class="gallery-box">
                 <div class="gallery-ele">
                     <div class="fig-box">
-                        <img class="img lazyload" data-src="{{ asset('image/appointment/landscape1.webp') }}" alt="町">
+                        <img class="img lazyload" data-src="{{ asset('image/result/pump.webp') }}" alt="町">
                     </div>
                     <div class="info-box">
-                        <h2 class="product">テキストテキストテキストテキスト</h2>
+                        <h2 class="product">Salvatore Ferragamo パンプス</h2>
                         <div class="bottom-box">
-                            <h3 class="cat">家電</h3>
-                            <time class="time">2026.1.31</time>
+                            <h3 class="cat">ファッション</h3>
+                            <time class="time">2026.10.28</time>
                         </div>
                     </div>
                     <div class="door door-left"></div>
@@ -55,13 +55,13 @@
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
-                        <img class="img lazyload" data-src="{{ asset('image/appointment/landscape1.webp') }}" alt="町">
+                        <img class="img lazyload" data-src="{{ asset('image/result/antique.webp') }}" alt="町">
                     </div>
                     <div class="info-box">
-                        <h2 class="product">テキストテキストテキストテキストテキストテキストテキストテキスト</h2>
+                        <h2 class="product">三代目 徳田八十吉 九谷焼</h2>
                         <div class="bottom-box">
-                            <h3 class="cat">家電</h3>
-                            <time class="time">2026.1.31</time>
+                            <h3 class="cat">陶磁器</h3>
+                            <time class="time">2026.10.06</time>
                         </div>
                     </div>
                     <div class="door door-left"></div>
@@ -69,13 +69,13 @@
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
-                        <img class="img lazyload" data-src="{{ asset('image/appointment/landscape1.webp') }}" alt="町">
+                        <img class="img lazyload" data-src="{{ asset('image/result/tea-utensil.webp') }}" alt="町">
                     </div>
                     <div class="info-box">
-                        <h2 class="product">テキストテキストテキストテキスト</h2>
+                        <h2 class="product">茶道具・煎茶道具一式</h2>
                         <div class="bottom-box">
-                            <h3 class="cat">家電</h3>
-                            <time class="time">2026.1.31</time>
+                            <h3 class="cat">骨董品</h3>
+                            <time class="time">2026.09.11</time>
                         </div>
                     </div>
                     <div class="door door-left"></div>
@@ -83,13 +83,83 @@
                 </div>
                 <div class="gallery-ele">
                     <div class="fig-box">
-                        <img class="img lazyload" data-src="{{ asset('image/appointment/landscape1.webp') }}" alt="町">
+                        <img class="img lazyload" data-src="{{ asset('image/result/guitar.webp') }}" alt="町">
                     </div>
                     <div class="info-box">
-                        <h2 class="product">テキストテキストテキストテキスト</h2>
+                        <h2 class="product">Fender ストラトキャスター</h2>
+                        <div class="bottom-box">
+                            <h3 class="cat">楽器</h3>
+                            <time class="time">2026.06.10</time>
+                        </div>
+                    </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
+                </div>
+                <div class="gallery-ele">
+                    <div class="fig-box">
+                        <img class="img lazyload" data-src="{{ asset('image/result/lighter.webp') }}" alt="町">
+                    </div>
+                    <div class="info-box">
+                        <h2 class="product">S.T. Dupont ライター</h2>
+                        <div class="bottom-box">
+                            <h3 class="cat">ホビー</h3>
+                            <time class="time">2026.06.02</time>
+                        </div>
+                    </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
+                </div>
+                <div class="gallery-ele">
+                    <div class="fig-box">
+                        <img class="img lazyload" data-src="{{ asset('image/result/gold-cup.webp') }}" alt="町">
+                    </div>
+                    <div class="info-box">
+                        <h2 class="product">純金盃</h2>
+                        <div class="bottom-box">
+                            <h3 class="cat">貴金属</h3>
+                            <time class="time">2026.05.28</time>
+                        </div>
+                    </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
+                </div>
+                <div class="gallery-ele">
+                    <div class="fig-box">
+                        <img class="img lazyload" data-src="{{ asset('image/result/drawer.webp') }}" alt="町">
+                    </div>
+                    <div class="info-box">
+                        <h2 class="product">松本民芸家具 和箪笥</h2>
+                        <div class="bottom-box">
+                            <h3 class="cat">家具</h3>
+                            <time class="time">2026.05.06</time>
+                        </div>
+                    </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
+                </div>
+                <div class="gallery-ele">
+                    <div class="fig-box">
+                        <img class="img lazyload" data-src="{{ asset('image/result/dress-shoe.webp') }}" alt="町">
+                    </div>
+                    <div class="info-box">
+                        <h2 class="product">メンズ レザーシューズ</h2>
+                        <div class="bottom-box">
+                            <h3 class="cat">ファッション</h3>
+                            <time class="time">2026.04.29</time>
+                        </div>
+                    </div>
+                    <div class="door door-left"></div>
+                    <div class="door door-right"></div>
+                </div>
+                <div class="gallery-ele">
+                    <div class="fig-box">
+                        <img class="img lazyload" data-src="{{ asset('image/result/sewing-machine.webp') }}" alt="町">
+                    </div>
+                    <div class="info-box">
+                        <h2 class="product">JANOME 電動ミシン 672</h2>
                         <div class="bottom-box">
                             <h3 class="cat">家電</h3>
-                            <time class="time">2026.1.31</time>
+                            <time class="time">2026.04.07</time>
                         </div>
                     </div>
                     <div class="door door-left"></div>

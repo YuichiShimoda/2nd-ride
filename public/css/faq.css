@@ -432,25 +432,15 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 1100px) {
   #faq .desc-box {
-    width: calc(100vw - 300px);
-  }
-}
-@media screen and (max-width: 800px) {
-  #faq .desc-box {
-    width: calc(100vw - 240px);
+    width: calc(100vw - 200px);
   }
 }
 @media screen and (max-width: 700px) {
   #faq .desc-box {
-    width: calc(100vw - 180px);
+    width: calc(100vw - 160px);
   }
 }
 @media screen and (max-width: 600px) {
-  #faq .desc-box {
-    width: calc(100vw - 140px);
-  }
-}
-@media screen and (max-width: 450px) {
   #faq .desc-box {
     width: calc(100vw - 120px);
   }
@@ -491,10 +481,14 @@ body::-webkit-scrollbar {
   color: #777;
   opacity: 0;
 }
+@media screen and (max-width: 700px) {
+  #faq .desc-box > p {
+    text-align: left;
+  }
+}
 @media screen and (max-width: 600px) {
   #faq .desc-box > p {
     font-size: 13px;
-    text-align: left;
   }
 }
 #faq .fax-box {
@@ -607,11 +601,12 @@ body::-webkit-scrollbar {
 #faq .fax-box .faq-ele .each-q .question-box {
   display: flex;
   justify-content: flex-start;
-  align-items: center;
+  align-items: flex-start;
   width: 100%;
 }
 #faq .fax-box .faq-ele .each-q .question-box .triangle {
   display: block;
+  margin-top: 0.2em;
   font-weight: 400;
   font-size: 15px;
   line-height: 1.5;
@@ -623,6 +618,11 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 1000px) {
   #faq .fax-box .faq-ele .each-q .question-box .triangle {
     font-size: 13px;
+  }
+}
+@media screen and (max-width: 500px) {
+  #faq .fax-box .faq-ele .each-q .question-box .triangle {
+    margin-top: 0.05em;
   }
 }
 #faq .fax-box .faq-ele .each-q .question-box .tit {
