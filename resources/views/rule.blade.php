@@ -26,7 +26,14 @@
 
 @section('content')
     <section id="title">
-        <h1>特定商取引法に基づく表記</h1>
+        <div class="content-box">
+            <p class="en" data-splitting>LEGAL</p>
+            <p class="en" data-splitting>NOTICE</p>
+            <h1 class="tit">特定商取引法に基づく表記</h1>
+        </div>
+        <img class="left-shage lazyload" data-src="{{ asset('/image/rule/left-shape.svg') }}" alt="シェイプ">
+        <img class="right-shage lazyload" data-src="{{ asset('/image/rule/right-shape.svg') }}" alt="シェイプ">
+    </section>
     </section>
 
 
@@ -48,11 +55,11 @@
                 </div>
                 <div class="outline-ele">
                     <P>電話番号</P>
-                    <p>070-1146-4820</p>
+                    <a class="tel" href="tel:07011464820">070-1146-4820</a>
                 </div>
                 <div class="outline-ele">
                     <P>メールアドレス</P>
-                    <p><img class="email" loading="lazy" src="{{ asset('/image/rule/email.svg') }}" alt=""></p>
+                    <a class="mail" href="mailto:info@2nd-ride.jp">info@2nd-ride.jp</a>
                 </div>
                 <div class="outline-ele">
                     <P>クーリングオフについて</P>
@@ -73,6 +80,10 @@
 
 @section('js')
     @vite([
-        'resources/js/rule.js',
+        'resources/js/defense.ts',
+        'resources/js/hamburger-menu.ts',
+        'resources/js/smooth-scroll.ts',
+        'resources/js/mouse.ts',
+        'resources/js/rule.ts',
     ])
 @stop

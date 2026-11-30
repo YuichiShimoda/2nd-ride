@@ -31,7 +31,7 @@
                 <p class="en">APPOINTMENT</p>
                 <h1 class="tit">ご予約</h1>
                 <div class="desc-box">
-                    <p>お問い合わせいただき、誠にありがとうございます。</p>
+                    <p>ご予約いただき、誠にありがとうございます。</p>
                     <p>ご入力いただいたメールアドレス宛に、<br>自動確認メールを送信いたしましたのでご確認ください。</p>
                 </div>
                 <a class="top-link" href="{{ route('top') }}">

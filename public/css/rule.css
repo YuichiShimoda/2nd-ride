@@ -14,14 +14,6 @@ body::-webkit-scrollbar {
 #wrap {
   overflow: hidden;
   min-height: 100vh;
-  background: url("../image/rule-bg.png");
-  background-size: 200px;
-  background-repeat: repeat;
-}
-@media screen and (max-width: 500px) {
-  #wrap {
-    background-size: 120px;
-  }
 }
 
 *::selection {
@@ -33,99 +25,366 @@ body::-webkit-scrollbar {
 }
 
 #title {
-  display: block;
-  width: 1200px;
-  padding: 0 0 120px;
-  margin: 240px auto 0;
-  border-bottom: solid 1px #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 60vh;
+  background: url("../image/faq/fv-bg.webp");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: top center;
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 200px;
+  will-change: transform;
 }
-@media screen and (max-width: 1400px) {
+@media screen and (max-width: 1500px) {
   #title {
-    width: 1000px;
-    padding: 0 0 80px;
-    margin: 200px auto 0;
+    height: 50vh;
   }
 }
-@media screen and (max-width: 1100px) {
+@media screen and (max-width: 1200px) {
   #title {
-    width: calc(100vw - 100px);
+    height: 45vh;
   }
 }
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 1000px) {
   #title {
-    margin: 160px auto 0;
-    padding: 0 0 60px;
+    height: 40vh;
   }
 }
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 850px) {
   #title {
-    width: calc(100vw - 60px);
-    padding: 0 0 40px;
+    height: 36vh;
   }
 }
 @media screen and (max-width: 450px) {
   #title {
-    width: calc(100vw - 30px);
-    padding: 0 0 30px;
-    margin: 150px auto 0;
+    height: 60vh;
+    background: url("../image/faq/fv-bg-sp.webp");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: top center;
   }
 }
-#title h1 {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 38px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
+#title.is-show .content-box .en {
+  opacity: 1;
 }
-@media screen and (max-width: 1400px) {
-  #title h1 {
+#title.is-show .content-box .en .word .char::before {
+  animation: slashTopLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#title.is-show .content-box .en .word .char::after {
+  animation: slashBottomLoop 8s calc(var(--char-index) * 0.07s + 1s) cubic-bezier(0.16, 1, 0.3, 1);
+}
+#title.is-show .content-box .tit {
+  transform: scale(1);
+  opacity: 1;
+  filter: blur(0);
+  transition: all 0.5s 1.5s ease-in-out;
+}
+#title.is-end .content-box .en .word .char {
+  color: initial;
+  background: linear-gradient(180deg, white 0%, #222222 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+#title.is-end .content-box .en .word .char::before {
+  opacity: 0;
+}
+#title.is-end .content-box .en .word .char::after {
+  opacity: 0;
+}
+#title.is-end .content-box .tit {
+  color: #00a000;
+  transition: all 1s ease-in-out;
+}
+#title.is-end .left-shage {
+  opacity: 1;
+  transform: scale(1) translateZ(0);
+}
+#title.is-end .right-shage {
+  opacity: 1;
+  transform: scale(1) translateZ(0);
+}
+#title .content-box {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+}
+#title .content-box .en {
+  display: block;
+  text-align: center;
+  opacity: 0;
+}
+#title .content-box .en .word .char {
+  display: inline-block;
+  font-weight: 900;
+  font-size: 95px;
+  line-height: 1;
+  font-family: "eurostile-extended", sans-serif;
+  letter-spacing: 0.2em;
+  color: transparent;
+  position: relative;
+  transition: all 1s ease-in-out;
+}
+@media screen and (max-width: 1600px) {
+  #title .content-box .en .word .char {
+    font-size: calc(6vw - 6px);
+  }
+}
+@media screen and (max-width: 1000px) {
+  #title .content-box .en .word .char {
+    font-size: calc(5.3vw + 10.7px);
+  }
+}
+@media screen and (max-width: 700px) {
+  #title .content-box .en .word .char {
+    font-size: 48px;
+  }
+}
+@media screen and (max-width: 500px) {
+  #title .content-box .en .word .char {
+    font-size: 40px;
+  }
+}
+@media screen and (max-width: 450px) {
+  #title .content-box .en .word .char {
+    font-size: 36px;
+  }
+}
+@media screen and (max-width: 420px) {
+  #title .content-box .en .word .char {
     font-size: 34px;
   }
 }
-@media screen and (max-width: 900px) {
-  #title h1 {
+@media screen and (max-width: 400px) {
+  #title .content-box .en .word .char {
     font-size: 32px;
   }
 }
-@media screen and (max-width: 700px) {
-  #title h1 {
-    font-size: 28px;
+@media screen and (max-width: 380px) {
+  #title .content-box .en .word .char {
+    font-size: 30px;
+  }
+}
+#title .content-box .en .word .char::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #111;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(0 0, 70% 0, 30% 100%, 0 100%);
+}
+#title .content-box .en .word .char::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: attr(data-char);
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #000;
+  opacity: 0;
+  visibility: visible !important;
+  clip-path: polygon(70% 0, 100% 0, 100% 100%, 30% 100%);
+}
+#title .content-box .en .word .char::selection {
+  color: #555;
+}
+#title .content-box .tit {
+  display: block;
+  width: 100%;
+  margin-top: 40px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1;
+  font-family: "Noto Sans JP", sans-serif;
+  letter-spacing: 0.25em;
+  text-align: center;
+  color: #D0D0D0;
+  transform: scale(0);
+  opacity: 0;
+  filter: blur(1em);
+}
+@media screen and (max-width: 1500px) {
+  #title .content-box .tit {
+    margin-top: 35px;
+    font-size: 20px;
+  }
+}
+@media screen and (max-width: 1300px) {
+  #title .content-box .tit {
+    margin-top: 30px;
+    font-size: 18px;
+  }
+}
+@media screen and (max-width: 1000px) {
+  #title .content-box .tit {
+    margin-top: 23px;
+    font-size: 16px;
   }
 }
 @media screen and (max-width: 500px) {
-  #title h1 {
-    font-size: 24px;
+  #title .content-box .tit {
+    margin-top: 20px;
   }
 }
 @media screen and (max-width: 450px) {
-  #title h1 {
-    font-size: 22px;
+  #title .content-box .tit {
+    margin-top: 17px;
+    font-size: 15px;
+  }
+}
+@media screen and (max-width: 420px) {
+  #title .content-box .tit {
+    letter-spacing: 0.2em;
+  }
+}
+@media screen and (max-width: 400px) {
+  #title .content-box .tit {
+    letter-spacing: 0.15em;
+  }
+}
+#title .left-shage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+  width: fit-content;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  pointer-events: none;
+}
+@media screen and (max-width: 450px) {
+  #title .left-shage {
+    display: block;
+    width: 30vw;
+    object-fit: cover;
+    object-position: top left;
+    opacity: 0;
+    transform-origin: top left;
+    transform: scale(1.2) translateZ(70px);
+    transition: all 0.4s 0.3s ease-in-out;
+  }
+}
+#title .right-shage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: none;
+  width: fit-content;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  pointer-events: none;
+}
+@media screen and (max-width: 450px) {
+  #title .right-shage {
+    display: block;
+    width: 30vw;
+    object-fit: cover;
+    object-position: bottom right;
+    opacity: 0;
+    transform-origin: bottom right;
+    transform: scale(1.2) translateZ(70px);
+    transition: all 0.4s 0.3s ease-in-out;
   }
 }
 
+@keyframes slashTopLoop {
+  0% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(-20%, -60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+}
+@keyframes slashBottomLoop {
+  0% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+  7% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(0, 0);
+    filter: blur(0);
+    opacity: 1;
+  }
+  80%, 100% {
+    transform: translate(20%, 60%);
+    filter: blur(10px);
+    opacity: 0;
+  }
+}
 #clause {
   display: block;
   width: 1200px;
-  margin: 120px auto 100px;
+  margin: 240px auto 260px;
+}
+@media screen and (max-width: 1600px) {
+  #clause {
+    margin: 200px auto 240px;
+  }
+}
+@media screen and (max-width: 1500px) {
+  #clause {
+    margin: 180px auto 200px;
+  }
 }
 @media screen and (max-width: 1400px) {
   #clause {
     width: 1000px;
-    margin: 100px auto 100px;
+    margin: 170px auto 200px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  #clause {
+    margin: 150px auto 180px;
   }
 }
 @media screen and (max-width: 1100px) {
   #clause {
     width: calc(100vw - 100px);
-    margin: 90px auto 80px;
+    margin: 140px auto 170px;
+  }
+}
+@media screen and (max-width: 800px) {
+  #clause {
+    margin: 120px auto 150px;
   }
 }
 @media screen and (max-width: 700px) {
   #clause {
-    margin: 50px auto 60px;
+    margin: 100px auto 120px;
   }
 }
 @media screen and (max-width: 500px) {
@@ -136,48 +395,77 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 450px) {
   #clause {
     width: calc(100vw - 30px);
-    margin: 40px auto 40px;
+    margin: 80px auto 100px;
   }
 }
-#clause > .outline {
+@media screen and (max-width: 400px) {
+  #clause {
+    margin: 70px auto 90px;
+  }
+}
+#clause .outline {
   display: block;
-  width: 100%;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 2;
   font-family: "Noto Sans JP", sans-serif;
   letter-spacing: 0.05em;
   text-align: center;
-  color: #555;
+  color: #777;
 }
-@media screen and (max-width: 500px) {
-  #clause > .outline {
+@media screen and (max-width: 600px) {
+  #clause .outline {
     font-size: 14px;
   }
 }
-#clause > .outline > span {
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
 #clause > .info-box {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin: 60px auto 0;
-  width: 900px;
+  display: block;
+  width: 1080px;
+  margin: 100px auto 0;
+}
+@media screen and (max-width: 1400px) {
+  #clause > .info-box {
+    width: 950px;
+    margin: 80px auto 0;
+  }
+}
+@media screen and (max-width: 1200px) {
+  #clause > .info-box {
+    width: calc(100vw - 300px);
+  }
 }
 @media screen and (max-width: 1100px) {
   #clause > .info-box {
-    width: 85%;
+    width: calc(100vw - 200px);
   }
 }
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 800px) {
   #clause > .info-box {
-    width: 90%;
+    width: calc(100vw - 160px);
+    margin: 70px auto 0;
+  }
+}
+@media screen and (max-width: 700px) {
+  #clause > .info-box {
+    width: calc(100vw - 120px);
+    margin: 60px auto 0;
+  }
+}
+@media screen and (max-width: 600px) {
+  #clause > .info-box {
+    width: calc(100vw - 80px);
+    margin: 50px auto 0;
+  }
+}
+@media screen and (max-width: 450px) {
+  #clause > .info-box {
+    width: calc(100vw - 60px);
+    margin: 45px auto 0;
+  }
+}
+@media screen and (max-width: 400px) {
+  #clause > .info-box {
+    width: calc(100vw - 40px);
     margin: 40px auto 0;
   }
 }
@@ -192,7 +480,7 @@ body::-webkit-scrollbar {
 }
 #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(1) {
   display: block;
-  font-weight: 550;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   font-family: "Noto Sans JP", sans-serif;
@@ -221,7 +509,7 @@ body::-webkit-scrollbar {
   padding-bottom: 35px;
   padding-left: 50px;
   border-left: solid 1px #666;
-  font-weight: 550;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   font-family: "Noto Sans JP", sans-serif;
@@ -245,20 +533,10 @@ body::-webkit-scrollbar {
     padding-bottom: 25px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .email, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .email {
-  display: inline;
-  width: 170px;
-  vertical-align: baseline;
-}
-@media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .email, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .email {
-    width: 150px;
-  }
-}
 #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .num, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .num {
   display: inline;
   margin: 0 0.2em;
-  font-weight: 550;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   font-family: "Noto Sans JP", sans-serif;
@@ -268,6 +546,39 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 700px) {
   #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .num, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .num {
     font-size: 14px;
+  }
+}
+#clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+  display: block;
+  padding-bottom: 35px;
+  padding-left: 50px;
+  border-left: solid 1px #666;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: "Noto Sans JP", sans-serif;
+  letter-spacing: 0.05em;
+  color: #555;
+  transition: all 0.5s ease-in-out;
+}
+#clause > .info-box > .left-box > .outline-ele .tel:hover, #clause > .info-box > .left-box > .outline-ele .mail:hover, #clause > .info-box .right-box > .outline-ele .tel:hover, #clause > .info-box .right-box > .outline-ele .mail:hover {
+  color: #00a000;
+}
+@media screen and (max-width: 900px) {
+  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+    padding-bottom: 30px;
+  }
+}
+@media screen and (max-width: 700px) {
+  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+    font-size: 14px;
+    padding-left: 30px;
+  }
+}
+@media screen and (max-width: 400px) {
+  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+    padding-left: 20px;
+    padding-bottom: 25px;
   }
 }
 #clause > .info-box > .left-box > .outline-ele:first-of-type > p, #clause > .info-box .right-box > .outline-ele:first-of-type > p {
@@ -334,669 +645,4 @@ body::-webkit-scrollbar {
   #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
     width: calc(100% - 130px);
   }
-}
-#clause > .info-box > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .info-box > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .info-box > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .info-box > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .info-box > .desc {
-  display: block;
-  width: 100%;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 700px) {
-  #clause > .info-box > .desc {
-    font-size: 14px;
-  }
-}
-#clause > .info-box > .desc:nth-child(2) {
-  margin-top: 30px;
-}
-@media screen and (max-width: 600px) {
-  #clause > .info-box > .desc:nth-child(2) {
-    margin-top: 20px;
-  }
-}
-#clause > .info-box > .paragraph_box {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele {
-  display: block;
-  width: 100%;
-  margin-top: 15px;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele > .tit {
-  display: block;
-  width: 100%;
-  padding-left: 39px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -1.6em;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele > .desc {
-  display: block;
-  width: 100%;
-  margin-top: 10px;
-  padding-left: 39px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele > .itemization {
-  display: block;
-  width: 100%;
-  padding-left: 53px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -1em;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele > .itemization > span {
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .info-box > .paragraph_box > .paragraph_ele:first-of-type {
-  margin-top: 0;
-}
-#clause > .article_box.sect2 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect2 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect2 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect2 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect2 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect2 > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .article_box.sect2 > .desc {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect2 > .desc {
-    font-size: 14px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect2 > .desc {
-    margin-top: 20px;
-  }
-}
-#clause > .article_box.sect2 > .paragraph_box {
-  display: block;
-  width: 100%;
-  margin-top: 10px;
-}
-#clause > .article_box.sect2 > .paragraph_box > p {
-  display: block;
-  width: 100%;
-  padding-left: 39px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -1.6em;
-}
-#clause > .article_box.sect2 > .paragraph_box > p > span {
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .article_box.sect3 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect3 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect3 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect3 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect3 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect3 > .tit {
-    font-size: 16px;
-  }
-}
-@media screen and (max-width: 500px) {
-  #clause > .article_box.sect3 > .tit {
-    padding-left: 1.3em;
-    text-indent: -1.3em;
-    line-height: 1.3;
-  }
-}
-#clause > .article_box.sect3 > .desc {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect3 > .desc {
-    font-size: 14px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect3 > .desc {
-    margin-top: 20px;
-  }
-}
-#clause > .article_box.sect3 > .note {
-  display: block;
-  width: 100%;
-  margin-top: 3px;
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1.5;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  padding-left: 1.3em;
-  text-indent: -1.3em;
-}
-#clause > .article_box.sect3 > .link_box {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  width: fit-content;
-  margin-top: 10px;
-  margin-left: 17px;
-}
-@media screen and (max-width: 500px) {
-  #clause > .article_box.sect3 > .link_box {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
-#clause > .article_box.sect3 > .link_box a {
-  display: block;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #5184c9;
-}
-@media screen and (max-width: 500px) {
-  #clause > .article_box.sect3 > .link_box a {
-    line-height: 1.7;
-  }
-}
-#clause > .article_box.sect3 > .link_box span {
-  display: block;
-  padding: 0 5px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 500px) {
-  #clause > .article_box.sect3 > .link_box span {
-    display: none;
-  }
-}
-#clause > .article_box.sect4 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect4 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect4 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect4 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect4 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect4 > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .article_box.sect4 > .paragraph_box {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele {
-  display: block;
-  width: 100%;
-  margin-top: 15px;
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele > .tit {
-  display: block;
-  width: 100%;
-  padding-left: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -2em;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect4 > .paragraph_box > .paragraph_ele > .tit {
-    font-size: 14px;
-  }
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele > .list_box {
-  display: block;
-  width: 100%;
-  margin-top: 10px;
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele > .list_box > p {
-  display: block;
-  width: 100%;
-  padding-left: 54px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -1.7em;
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele > .list_box > p > span {
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .article_box.sect4 > .paragraph_box > .paragraph_ele:first-of-type {
-  margin-top: 0;
-}
-#clause > .article_box.sect5 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect5 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect5 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect5 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect5 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect5 > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .article_box.sect5 > .paragraph_box {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-}
-#clause > .article_box.sect5 > .paragraph_box > .paragraph_ele {
-  display: block;
-  width: 100%;
-  margin-top: 15px;
-}
-#clause > .article_box.sect5 > .paragraph_box > .paragraph_ele > .tit {
-  display: block;
-  width: 100%;
-  padding-left: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -2em;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect5 > .paragraph_box > .paragraph_ele > .tit {
-    font-size: 14px;
-  }
-}
-#clause > .article_box.sect5 > .paragraph_box > .paragraph_ele > .tit > span {
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .article_box.sect5 > .paragraph_box > .paragraph_ele > .itemization {
-  display: block;
-  width: 100%;
-  padding-left: 39px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-  text-indent: -1em;
-}
-#clause > .article_box.sect5 > .paragraph_box > .paragraph_ele:first-of-type {
-  margin-top: 0;
-}
-#clause > .article_box.sect7 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect7 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect7 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect7 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect7 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect7 > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .article_box.sect7 > .desc {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect7 > .desc {
-    font-size: 14px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect7 > .desc {
-    margin-top: 20px;
-  }
-}
-#clause > .article_box.sect7 > .info_box {
-  display: block;
-  width: 100%;
-  margin-top: 15px;
-}
-#clause > .article_box.sect7 > .info_box > p {
-  display: block;
-  width: 100%;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .article_box.sect7 > .info_box > .item {
-  margin-top: 10px;
-  font-weight: 700;
-  font-size: 13px;
-}
-#clause > .article_box.sect7 > .info_box > .item > span {
-  font-weight: 450;
-  font-size: 12px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-#clause > .article_box.sect7 > .info_box > .item:nth-of-type(1) {
-  margin-top: 0;
-}
-#clause > .article_box.sect7 > .info_box a {
-  display: block;
-  width: fit-content;
-  padding: 0 3px 4px;
-  margin-top: 5px;
-  border-bottom: solid 1px #306ec1;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #306ec1;
-}
-@media screen and (max-width: 500px) {
-  #clause > .article_box.sect7 > .info_box a {
-    font-size: 13px;
-  }
-}
-#clause > .article_box.sect10 {
-  display: block;
-  width: 100%;
-  margin: 80px auto 0;
-}
-@media screen and (max-width: 1000px) {
-  #clause > .article_box.sect10 {
-    margin: 40px auto 0;
-  }
-}
-#clause > .article_box.sect10 > .tit {
-  display: block;
-  width: 100%;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #0C2A81;
-}
-@media screen and (max-width: 1400px) {
-  #clause > .article_box.sect10 > .tit {
-    font-size: 22px;
-  }
-}
-@media screen and (max-width: 1100px) {
-  #clause > .article_box.sect10 > .tit {
-    font-size: 20px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect10 > .tit {
-    font-size: 16px;
-  }
-}
-#clause > .article_box.sect10 > .desc {
-  display: block;
-  width: 100%;
-  margin-top: 30px;
-  font-weight: 550;
-  font-size: 16px;
-  line-height: 1.7;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  color: #555;
-}
-@media screen and (max-width: 700px) {
-  #clause > .article_box.sect10 > .desc {
-    font-size: 14px;
-  }
-}
-@media screen and (max-width: 600px) {
-  #clause > .article_box.sect10 > .desc {
-    margin-top: 20px;
-  }
-}
-#clause > .article_box.sect10 > .create_date {
-  display: block;
-  width: 100%;
-  margin-top: 20px;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  text-align: right;
-  color: #555;
-}
-#clause > .article_box.sect10 > .update_date {
-  display: block;
-  width: 100%;
-  margin-top: 0.5em;
-  font-weight: 450;
-  font-size: 14px;
-  line-height: 1;
-  font-family: "Noto Sans JP", sans-serif;
-  letter-spacing: 0.05em;
-  text-align: right;
-  color: #555;
 }

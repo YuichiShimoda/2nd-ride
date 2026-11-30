@@ -31,8 +31,8 @@
                 <p class="en" data-splitting>APPOINTMENT</p>
                 <h1 class="tit">ご予約</h1>
                 <div class="desc-box">
-                    <p>1日で返信します。テキストテキストテキストテキストテキスト</p>
-                    <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+                    <p>フォームよりご予約が可能ですので、ご利用ください。</p>
+                    <p>ご予約の確定は、日程調整をおこなった後に確定となります。</p>
                 </div>
             </div>
             <form class="form-input-box" action="{{ route('appointment.confirm') }}" method="POST">
