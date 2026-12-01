@@ -17,11 +17,14 @@ body::-webkit-scrollbar {
   position: fixed;
   top: 0;
   left: 0;
+  right: 0;
   display: flex;
   justify-content: flex-end;
   align-items: center;
   width: 100%;
+  max-width: 1920px;
   height: fit-content;
+  margin: auto;
   z-index: 1000;
   transition: all 0.5s ease-in-out;
 }
