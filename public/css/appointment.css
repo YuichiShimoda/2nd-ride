@@ -90,12 +90,7 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv {
-    padding: 20vh 0 90px;
-  }
-}
-@media screen and (max-width: 420px) {
-  #fv {
-    padding: 20vh 0 80px;
+    padding: 70px 0 70px;
   }
 }
 #fv.is-show .content-box .left-box .en {
@@ -310,12 +305,12 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv .content-box .left-box {
-    margin: 0 auto 11vh;
+    margin: 0 auto 35px;
   }
 }
 @media screen and (max-width: 400px) {
   #fv .content-box .left-box {
-    margin: 0 auto 11vh;
+    margin: 0 auto 30px;
   }
 }
 #fv .content-box .left-box .en {
