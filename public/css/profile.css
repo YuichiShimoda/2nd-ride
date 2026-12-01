@@ -1,5 +1,4 @@
 body {
-  overflow-x: hidden;
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
@@ -12,7 +11,7 @@ body::-webkit-scrollbar {
 }
 
 #wrap {
-  overflow: hidden;
+  overflow: initial !important;
   min-height: 100vh;
 }
 
@@ -685,5 +684,144 @@ body::-webkit-scrollbar {
 @media screen and (max-width: 380px) {
   #intro .content-box .desc-box > p .emphasis {
     font-size: 14px;
+  }
+}
+
+#career {
+  display: block;
+  width: 100%;
+  height: 400vh;
+  clip-path: inset(50% 50% 50% 50%);
+}
+#career .container {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#career .container .sticky-box {
+  position: sticky;
+  top: 0;
+  display: block;
+  width: 100%;
+  height: 100vh;
+}
+#career .container .sticky-box .content-box {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+#career .container .sticky-box .content-box .scene1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  object-position: top center;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  z-index: 4;
+}
+#career .container .sticky-box .content-box .scene1.pc {
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene1.pc {
+    display: none;
+  }
+}
+#career .container .sticky-box .content-box .scene1.sp {
+  display: none;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene1.sp {
+    display: block;
+  }
+}
+#career .container .sticky-box .content-box .scene2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transform-origin: top center;
+  transform: scale(1.1);
+  z-index: 3;
+}
+#career .container .sticky-box .content-box .scene2.pc {
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene2.pc {
+    display: none;
+  }
+}
+#career .container .sticky-box .content-box .scene2.sp {
+  display: none;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene2.sp {
+    display: block;
+  }
+}
+#career .container .sticky-box .content-box .scene3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transform-origin: top center;
+  transform: scale(1.1);
+  z-index: 2;
+}
+#career .container .sticky-box .content-box .scene3.pc {
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene3.pc {
+    display: none;
+  }
+}
+#career .container .sticky-box .content-box .scene3.sp {
+  display: none;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene3.sp {
+    display: block;
+  }
+}
+#career .container .sticky-box .content-box .scene4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  object-position: center;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  transform-origin: top center;
+  transform: scale(1.1);
+  z-index: 1;
+}
+#career .container .sticky-box .content-box .scene4.pc {
+  display: block;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene4.pc {
+    display: none;
+  }
+}
+#career .container .sticky-box .content-box .scene4.sp {
+  display: none;
+}
+@media screen and (max-width: 600px) {
+  #career .container .sticky-box .content-box .scene4.sp {
+    display: block;
   }
 }

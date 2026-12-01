@@ -56,6 +56,22 @@
 
 
 
+    <section id="career">
+        <div class="container">
+            <div class="sticky-box">
+                <div class="content-box">
+                    <img class="scene1 pc lazyload" data-src="{{ asset('/image/profile/scene1.webp') }}" alt="シーン1">
+                    <img class="scene2 pc lazyload" data-src="{{ asset('/image/profile/scene2.webp') }}" alt="シーン2">
+                    <img class="scene3 pc lazyload" data-src="{{ asset('/image/profile/scene3.webp') }}" alt="シーン3">
+                    <img class="scene4 pc lazyload" data-src="{{ asset('/image/profile/scene4.webp') }}" alt="シーン4">
+                    <img class="scene1 sp lazyload" data-src="{{ asset('/image/profile/scene1-sp.webp') }}" alt="シーン1">
+                    <img class="scene2 sp lazyload" data-src="{{ asset('/image/profile/scene2-sp.webp') }}" alt="シーン2">
+                    <img class="scene3 sp lazyload" data-src="{{ asset('/image/profile/scene3-sp.webp') }}" alt="シーン3">
+                    <img class="scene4 sp lazyload" data-src="{{ asset('/image/profile/scene4-sp.webp') }}" alt="シーン4">
+                </div>
+            </div>
+        </div>
+    </section>
 
 
 
