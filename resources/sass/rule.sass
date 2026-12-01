@@ -367,7 +367,7 @@ body::-webkit-scrollbar
 
 
 
-#clause
+#info
 	display: block
 	width: 1200px
 	margin: 240px auto 260px
@@ -391,10 +391,10 @@ body::-webkit-scrollbar
 		width: calc(100vw - 60px)
 	+bp450
 		width: calc(100vw - 30px)
-		margin: 80px auto 100px
+		margin: 80px auto 80px
 	+bp400
-		margin: 70px auto 90px
-	.outline
+		margin: 70px auto 70px
+	.desc
 		display: block
 		font-weight: 400
 		font-size: 15px
@@ -418,27 +418,37 @@ body::-webkit-scrollbar
 			width: calc(100vw - 200px)
 		+bp800
 			width: calc(100vw - 160px)
-			margin: 70px auto 0
+			margin: 80px auto 0
 		+bp700
 			width: calc(100vw - 120px)
-			margin: 60px auto 0
+			margin: 70px auto 0
 		+bp600
 			width: calc(100vw - 80px)
-			margin: 50px auto 0
+			margin: 60px auto 0
 		+bp450
 			width: calc(100vw - 60px)
-			margin: 45px auto 0
+			margin: 50px auto 0
 		+bp400
 			width: calc(100vw - 40px)
-			margin: 40px auto 0
-		> .left-box, .right-box
+			margin: 45px auto 0
+		.left-box, .right-box
 			display: block
-			> .outline-ele
+			.outline-ele
 				display: flex
 				justify-content: flex-start
 				align-items: flex-start
 				width: 100%
-				> p:nth-of-type(1)
+				&:first-of-type
+					p
+						padding-top: 40px
+						+bp500
+							padding-top: 30px
+				&:last-of-type
+					p
+						padding-bottom: 40px
+						+bp500
+							padding-bottom: 30px
+				.item
 					display: block
 					font-weight: 400
 					font-size: 16px
@@ -454,11 +464,11 @@ body::-webkit-scrollbar
 						white-space: initial
 					+bp400
 						padding-right: 20px
-				> p:nth-of-type(2)
+				.detail
 					display: block
 					padding-bottom: 35px
 					padding-left: 50px
-					border-left: solid 1px #666
+					border-left: solid 0.5px #666
 					font-weight: 400
 					font-size: 16px
 					line-height: 1.5
@@ -488,7 +498,7 @@ body::-webkit-scrollbar
 					display: block
 					padding-bottom: 35px
 					padding-left: 50px
-					border-left: solid 1px #666
+					border-left: solid 0.5px #666
 					font-weight: 400
 					font-size: 16px
 					line-height: 1.5
@@ -506,20 +516,10 @@ body::-webkit-scrollbar
 					+bp400
 						padding-left: 20px
 						padding-bottom: 25px
-			> .outline-ele:first-of-type
-				> p
-					padding-top: 40px
-					+bp500
-						padding-top: 30px
-			> .outline-ele:last-of-type
-				> p
-					padding-bottom: 40px
-					+bp500
-						padding-bottom: 30px
-		> .left-box
+		.left-box
 			width: 100%
-			> .outline-ele
-				> p:nth-of-type(1)
+			.outline-ele
+				.item
 					width: 260px
 					+bp1100
 						width: 230px
@@ -529,7 +529,16 @@ body::-webkit-scrollbar
 						width: 140px
 					+bp400
 						width: 130px
-				> p:nth-of-type(2)
+					.bracket
+						display: inline-block
+						padding: 0
+						font-weight: 400
+						font-size: 0.9em
+						line-height: 1.5
+						font-family: $noto-sans
+						letter-spacing: 0.05em
+						color: #333
+				.detail
 					width: calc(100% - 260px)
 					+bp1100
 						width: calc(100% - 230px)

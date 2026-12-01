@@ -345,65 +345,65 @@ body::-webkit-scrollbar {
     opacity: 0;
   }
 }
-#clause {
+#info {
   display: block;
   width: 1200px;
   margin: 240px auto 260px;
 }
 @media screen and (max-width: 1600px) {
-  #clause {
+  #info {
     margin: 200px auto 240px;
   }
 }
 @media screen and (max-width: 1500px) {
-  #clause {
+  #info {
     margin: 180px auto 200px;
   }
 }
 @media screen and (max-width: 1400px) {
-  #clause {
+  #info {
     width: 1000px;
     margin: 170px auto 200px;
   }
 }
 @media screen and (max-width: 1200px) {
-  #clause {
+  #info {
     margin: 150px auto 180px;
   }
 }
 @media screen and (max-width: 1100px) {
-  #clause {
+  #info {
     width: calc(100vw - 100px);
     margin: 140px auto 170px;
   }
 }
 @media screen and (max-width: 800px) {
-  #clause {
+  #info {
     margin: 120px auto 150px;
   }
 }
 @media screen and (max-width: 700px) {
-  #clause {
+  #info {
     margin: 100px auto 120px;
   }
 }
 @media screen and (max-width: 500px) {
-  #clause {
+  #info {
     width: calc(100vw - 60px);
   }
 }
 @media screen and (max-width: 450px) {
-  #clause {
+  #info {
     width: calc(100vw - 30px);
-    margin: 80px auto 100px;
+    margin: 80px auto 80px;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause {
-    margin: 70px auto 90px;
+  #info {
+    margin: 70px auto 70px;
   }
 }
-#clause .outline {
+#info .desc {
   display: block;
   font-weight: 400;
   font-size: 15px;
@@ -414,71 +414,87 @@ body::-webkit-scrollbar {
   color: #777;
 }
 @media screen and (max-width: 600px) {
-  #clause .outline {
+  #info .desc {
     font-size: 14px;
   }
 }
-#clause > .info-box {
+#info > .info-box {
   display: block;
   width: 1080px;
   margin: 100px auto 0;
 }
 @media screen and (max-width: 1400px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: 950px;
     margin: 80px auto 0;
   }
 }
 @media screen and (max-width: 1200px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 300px);
   }
 }
 @media screen and (max-width: 1100px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 200px);
   }
 }
 @media screen and (max-width: 800px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 160px);
-    margin: 70px auto 0;
+    margin: 80px auto 0;
   }
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 120px);
-    margin: 60px auto 0;
+    margin: 70px auto 0;
   }
 }
 @media screen and (max-width: 600px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 80px);
-    margin: 50px auto 0;
+    margin: 60px auto 0;
   }
 }
 @media screen and (max-width: 450px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 60px);
-    margin: 45px auto 0;
+    margin: 50px auto 0;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box {
+  #info > .info-box {
     width: calc(100vw - 40px);
-    margin: 40px auto 0;
+    margin: 45px auto 0;
   }
 }
-#clause > .info-box > .left-box, #clause > .info-box .right-box {
+#info > .info-box .left-box, #info > .info-box .right-box {
   display: block;
 }
-#clause > .info-box > .left-box > .outline-ele, #clause > .info-box .right-box > .outline-ele {
+#info > .info-box .left-box .outline-ele, #info > .info-box .right-box .outline-ele {
   display: flex;
   justify-content: flex-start;
   align-items: flex-start;
   width: 100%;
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(1) {
+#info > .info-box .left-box .outline-ele:first-of-type p, #info > .info-box .right-box .outline-ele:first-of-type p {
+  padding-top: 40px;
+}
+@media screen and (max-width: 500px) {
+  #info > .info-box .left-box .outline-ele:first-of-type p, #info > .info-box .right-box .outline-ele:first-of-type p {
+    padding-top: 30px;
+  }
+}
+#info > .info-box .left-box .outline-ele:last-of-type p, #info > .info-box .right-box .outline-ele:last-of-type p {
+  padding-bottom: 40px;
+}
+@media screen and (max-width: 500px) {
+  #info > .info-box .left-box .outline-ele:last-of-type p, #info > .info-box .right-box .outline-ele:last-of-type p {
+    padding-bottom: 30px;
+  }
+}
+#info > .info-box .left-box .outline-ele .item, #info > .info-box .right-box .outline-ele .item {
   display: block;
   font-weight: 400;
   font-size: 16px;
@@ -489,26 +505,26 @@ body::-webkit-scrollbar {
   color: #333;
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item, #info > .info-box .right-box .outline-ele .item {
     font-size: 14px;
   }
 }
 @media screen and (max-width: 500px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item, #info > .info-box .right-box .outline-ele .item {
     padding-right: 30px;
     white-space: initial;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item, #info > .info-box .right-box .outline-ele .item {
     padding-right: 20px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) {
+#info > .info-box .left-box .outline-ele .detail, #info > .info-box .right-box .outline-ele .detail {
   display: block;
   padding-bottom: 35px;
   padding-left: 50px;
-  border-left: solid 1px #666;
+  border-left: solid 0.5px #666;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -517,23 +533,23 @@ body::-webkit-scrollbar {
   color: #555;
 }
 @media screen and (max-width: 900px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail, #info > .info-box .right-box .outline-ele .detail {
     padding-bottom: 30px;
   }
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail, #info > .info-box .right-box .outline-ele .detail {
     font-size: 14px;
     padding-left: 30px;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2), #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail, #info > .info-box .right-box .outline-ele .detail {
     padding-left: 20px;
     padding-bottom: 25px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .num, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .num {
+#info > .info-box .left-box .outline-ele .detail .num, #info > .info-box .right-box .outline-ele .detail .num {
   display: inline;
   margin: 0 0.2em;
   font-weight: 400;
@@ -544,15 +560,15 @@ body::-webkit-scrollbar {
   color: #555;
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) .num, #clause > .info-box .right-box > .outline-ele > p:nth-of-type(2) .num {
+  #info > .info-box .left-box .outline-ele .detail .num, #info > .info-box .right-box .outline-ele .detail .num {
     font-size: 14px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+#info > .info-box .left-box .outline-ele .tel, #info > .info-box .left-box .outline-ele .mail, #info > .info-box .right-box .outline-ele .tel, #info > .info-box .right-box .outline-ele .mail {
   display: block;
   padding-bottom: 35px;
   padding-left: 50px;
-  border-left: solid 1px #666;
+  border-left: solid 0.5px #666;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -561,88 +577,82 @@ body::-webkit-scrollbar {
   color: #555;
   transition: all 0.5s ease-in-out;
 }
-#clause > .info-box > .left-box > .outline-ele .tel:hover, #clause > .info-box > .left-box > .outline-ele .mail:hover, #clause > .info-box .right-box > .outline-ele .tel:hover, #clause > .info-box .right-box > .outline-ele .mail:hover {
+#info > .info-box .left-box .outline-ele .tel:hover, #info > .info-box .left-box .outline-ele .mail:hover, #info > .info-box .right-box .outline-ele .tel:hover, #info > .info-box .right-box .outline-ele .mail:hover {
   color: #00a000;
 }
 @media screen and (max-width: 900px) {
-  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+  #info > .info-box .left-box .outline-ele .tel, #info > .info-box .left-box .outline-ele .mail, #info > .info-box .right-box .outline-ele .tel, #info > .info-box .right-box .outline-ele .mail {
     padding-bottom: 30px;
   }
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+  #info > .info-box .left-box .outline-ele .tel, #info > .info-box .left-box .outline-ele .mail, #info > .info-box .right-box .outline-ele .tel, #info > .info-box .right-box .outline-ele .mail {
     font-size: 14px;
     padding-left: 30px;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box > .left-box > .outline-ele .tel, #clause > .info-box > .left-box > .outline-ele .mail, #clause > .info-box .right-box > .outline-ele .tel, #clause > .info-box .right-box > .outline-ele .mail {
+  #info > .info-box .left-box .outline-ele .tel, #info > .info-box .left-box .outline-ele .mail, #info > .info-box .right-box .outline-ele .tel, #info > .info-box .right-box .outline-ele .mail {
     padding-left: 20px;
     padding-bottom: 25px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele:first-of-type > p, #clause > .info-box .right-box > .outline-ele:first-of-type > p {
-  padding-top: 40px;
-}
-@media screen and (max-width: 500px) {
-  #clause > .info-box > .left-box > .outline-ele:first-of-type > p, #clause > .info-box .right-box > .outline-ele:first-of-type > p {
-    padding-top: 30px;
-  }
-}
-#clause > .info-box > .left-box > .outline-ele:last-of-type > p, #clause > .info-box .right-box > .outline-ele:last-of-type > p {
-  padding-bottom: 40px;
-}
-@media screen and (max-width: 500px) {
-  #clause > .info-box > .left-box > .outline-ele:last-of-type > p, #clause > .info-box .right-box > .outline-ele:last-of-type > p {
-    padding-bottom: 30px;
-  }
-}
-#clause > .info-box > .left-box {
+#info > .info-box .left-box {
   width: 100%;
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1) {
+#info > .info-box .left-box .outline-ele .item {
   width: 260px;
 }
 @media screen and (max-width: 1100px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item {
     width: 230px;
   }
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item {
     width: 190px;
   }
 }
 @media screen and (max-width: 500px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item {
     width: 140px;
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(1) {
+  #info > .info-box .left-box .outline-ele .item {
     width: 130px;
   }
 }
-#clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
+#info > .info-box .left-box .outline-ele .item .bracket {
+  display: inline-block;
+  padding: 0;
+  font-weight: 400;
+  font-size: 0.9em;
+  line-height: 1.5;
+  font-family: "Noto Sans JP", sans-serif;
+  letter-spacing: 0.05em;
+  color: #333;
+}
+#info > .info-box .left-box .outline-ele .detail {
   width: calc(100% - 260px);
 }
 @media screen and (max-width: 1100px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail {
     width: calc(100% - 230px);
   }
 }
 @media screen and (max-width: 700px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail {
     width: calc(100% - 190px);
   }
 }
 @media screen and (max-width: 500px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail {
     width: calc(100% - 140px);
   }
 }
 @media screen and (max-width: 400px) {
-  #clause > .info-box > .left-box > .outline-ele > p:nth-of-type(2) {
+  #info > .info-box .left-box .outline-ele .detail {
     width: calc(100% - 130px);
   }
 }
