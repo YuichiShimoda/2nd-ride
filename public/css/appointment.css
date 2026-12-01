@@ -309,12 +309,12 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv .content-box .left-box {
-    margin: 0 auto 35px;
+    margin: 0 auto 11vh;
   }
 }
 @media screen and (max-width: 400px) {
   #fv .content-box .left-box {
-    margin: 0 auto 30px;
+    margin: 0 auto 11vh;
   }
 }
 #fv .content-box .left-box .en {
