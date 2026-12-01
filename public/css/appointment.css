@@ -85,12 +85,16 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 500px) {
   #fv {
-    padding: 90px 0 70px;
+    padding: 20vh 0 70px;
   }
 }
 @media screen and (max-width: 450px) {
   #fv {
-    padding: 70px 0 70px;
+    padding: 20vh 0 70px;
+    background: url("../image/appointment/bg-sp.webp");
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: top center;
   }
 }
 #fv.is-show .content-box .left-box .en {

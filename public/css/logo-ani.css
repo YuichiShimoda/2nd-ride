@@ -281,15 +281,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   20% {
-    transform: translate(147px, 28px) scale(2) rotate(-276deg);
+    transform: translate(118px, -29px) scale(2) rotate(207deg);
     opacity: 1;
   }
   40% {
-    transform: translate(114px, -10px) scale(1) rotate(263deg);
+    transform: translate(99px, 50px) scale(0.4) rotate(263deg);
     opacity: 0;
   }
   60% {
-    transform: translate(0, -2px) scale(1) rotate(0deg);
+    transform: translate(0, -1px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -302,15 +302,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   20% {
-    transform: translate(122px, -31px) scale(1.6) rotate(245deg);
+    transform: translate(111px, -31px) scale(2.4) rotate(140deg);
     opacity: 1;
   }
   40% {
-    transform: translate(147px, 5px) scale(0.4) rotate(164deg);
+    transform: translate(141px, -46px) scale(0.6) rotate(168deg);
     opacity: 0;
   }
   60% {
-    transform: translate(0, -4px) scale(1) rotate(0deg);
+    transform: translate(0, -2px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -323,15 +323,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   20% {
-    transform: translate(126px, -1px) scale(3.2) rotate(-322deg);
+    transform: translate(129px, 45px) scale(2) rotate(342deg);
     opacity: 1;
   }
   40% {
-    transform: translate(101px, 43px) scale(1) rotate(-107deg);
+    transform: translate(144px, 36px) scale(1.2) rotate(-63deg);
     opacity: 0;
   }
   60% {
-    transform: translate(0, -1px) scale(1) rotate(0deg);
+    transform: translate(0, -3px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -344,15 +344,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   20% {
-    transform: translate(104px, -29px) scale(1.8) rotate(-85deg);
+    transform: translate(94px, -47px) scale(1.6) rotate(-208deg);
     opacity: 1;
   }
   40% {
-    transform: translate(94px, 34px) scale(1) rotate(-291deg);
+    transform: translate(106px, 2px) scale(1.2) rotate(91deg);
     opacity: 0;
   }
   60% {
-    transform: translate(0, -4px) scale(1) rotate(0deg);
+    transform: translate(0, -3px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -365,15 +365,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   20% {
-    transform: translate(114px, -35px) scale(3) rotate(88deg);
+    transform: translate(124px, 21px) scale(2.2) rotate(-351deg);
     opacity: 1;
   }
   40% {
-    transform: translate(83px, -19px) scale(1.2) rotate(210deg);
+    transform: translate(105px, -21px) scale(1.2) rotate(248deg);
     opacity: 0;
   }
   60% {
-    transform: translate(0, -2px) scale(1) rotate(0deg);
+    transform: translate(0, 0px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -386,15 +386,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   35% {
-    transform: translate(87px, -17px) scale(1.4) rotate(220deg);
+    transform: translate(105px, 41px) scale(2.2) rotate(115deg);
     opacity: 1;
   }
   50% {
-    transform: translate(113px, 22px) scale(1.2) rotate(-5deg);
+    transform: translate(146px, -6px) scale(0.6) rotate(-339deg);
     opacity: 0;
   }
   70% {
-    transform: translate(0, 3px) scale(1) rotate(0deg);
+    transform: translate(0, 4px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -407,15 +407,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   35% {
-    transform: translate(106px, -3px) scale(1.2) rotate(-113deg);
+    transform: translate(102px, 28px) scale(1.4) rotate(196deg);
     opacity: 1;
   }
   50% {
-    transform: translate(130px, -48px) scale(0.6) rotate(276deg);
+    transform: translate(136px, -21px) scale(0.8) rotate(223deg);
     opacity: 0;
   }
   70% {
-    transform: translate(0, 2px) scale(1) rotate(0deg);
+    transform: translate(0, 5px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -428,15 +428,15 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   35% {
-    transform: translate(127px, 20px) scale(1.6) rotate(109deg);
+    transform: translate(113px, -41px) scale(2.8) rotate(20deg);
     opacity: 1;
   }
   50% {
-    transform: translate(110px, -7px) scale(1.2) rotate(171deg);
+    transform: translate(91px, -33px) scale(0.8) rotate(-269deg);
     opacity: 0;
   }
   70% {
-    transform: translate(0, 5px) scale(1) rotate(0deg);
+    transform: translate(0, 1px) scale(1) rotate(0deg);
     opacity: 0;
   }
   100% {
@@ -449,11 +449,11 @@
     transform: translate(0, 0) scale(1) rotate(0deg);
   }
   35% {
-    transform: translate(81px, 8px) scale(3) rotate(340deg);
+    transform: translate(117px, -47px) scale(2.2) rotate(62deg);
     opacity: 1;
   }
   50% {
-    transform: translate(113px, 19px) scale(0.6) rotate(-196deg);
+    transform: translate(92px, 42px) scale(1) rotate(290deg);
     opacity: 0;
   }
   70% {
@@ -471,15 +471,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(93px, 23px) scale(1.8) rotate(120deg);
+      transform: translate(95px, -21px) scale(3) rotate(-57deg);
       opacity: 1;
     }
     40% {
-      transform: translate(134px, 7px) scale(0.8) rotate(185deg);
+      transform: translate(141px, -21px) scale(1.2) rotate(282deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -2px) scale(1) rotate(0deg);
+      transform: translate(0, 0px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -492,15 +492,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(123px, 26px) scale(1.8) rotate(15deg);
+      transform: translate(138px, -16px) scale(2.6) rotate(-135deg);
       opacity: 1;
     }
     40% {
-      transform: translate(142px, -9px) scale(0.6) rotate(283deg);
+      transform: translate(123px, 29px) scale(0.6) rotate(310deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, 1px) scale(1) rotate(0deg);
+      transform: translate(0, 0px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -513,15 +513,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(147px, -12px) scale(3.2) rotate(312deg);
+      transform: translate(115px, -27px) scale(2.4) rotate(306deg);
       opacity: 1;
     }
     40% {
-      transform: translate(91px, -15px) scale(1.2) rotate(194deg);
+      transform: translate(136px, -18px) scale(0.6) rotate(161deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -1px) scale(1) rotate(0deg);
+      transform: translate(0, 0px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -534,11 +534,11 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(96px, -19px) scale(2) rotate(-257deg);
+      transform: translate(135px, -5px) scale(2) rotate(187deg);
       opacity: 1;
     }
     40% {
-      transform: translate(113px, 21px) scale(1.2) rotate(-352deg);
+      transform: translate(81px, -27px) scale(1.2) rotate(329deg);
       opacity: 0;
     }
     60% {
@@ -555,15 +555,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(106px, 30px) scale(1.2) rotate(306deg);
+      transform: translate(128px, 28px) scale(3) rotate(-49deg);
       opacity: 1;
     }
     40% {
-      transform: translate(115px, -7px) scale(1) rotate(-145deg);
+      transform: translate(88px, -2px) scale(0.4) rotate(-263deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -3px) scale(1) rotate(0deg);
+      transform: translate(0, 1px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -576,15 +576,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(95px, -29px) scale(1.4) rotate(-1deg);
+      transform: translate(147px, -11px) scale(1.8) rotate(-302deg);
       opacity: 1;
     }
     50% {
-      transform: translate(150px, 27px) scale(0.4) rotate(-177deg);
+      transform: translate(134px, -19px) scale(0.8) rotate(160deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 2px) scale(1) rotate(0deg);
+      transform: translate(0, 6px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -597,15 +597,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(118px, 0px) scale(1.4) rotate(39deg);
+      transform: translate(94px, -27px) scale(2.8) rotate(233deg);
       opacity: 1;
     }
     50% {
-      transform: translate(127px, -24px) scale(1.2) rotate(206deg);
+      transform: translate(150px, 22px) scale(0.4) rotate(112deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 1px) scale(1) rotate(0deg);
+      transform: translate(0, 4px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -618,11 +618,11 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(85px, 14px) scale(1.8) rotate(-271deg);
+      transform: translate(103px, -28px) scale(2) rotate(255deg);
       opacity: 1;
     }
     50% {
-      transform: translate(136px, -25px) scale(1.2) rotate(225deg);
+      transform: translate(144px, -5px) scale(1) rotate(-258deg);
       opacity: 0;
     }
     70% {
@@ -639,15 +639,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(84px, 28px) scale(2.2) rotate(-144deg);
+      transform: translate(119px, -20px) scale(2.8) rotate(273deg);
       opacity: 1;
     }
     50% {
-      transform: translate(111px, 28px) scale(0.6) rotate(268deg);
+      transform: translate(108px, 18px) scale(0.4) rotate(-52deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 5px) scale(1) rotate(0deg);
+      transform: translate(0, 6px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -662,15 +662,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(109px, 4px) scale(1.4) rotate(308deg);
+      transform: translate(89px, 21px) scale(1.4) rotate(-322deg);
       opacity: 1;
     }
     40% {
-      transform: translate(107px, 15px) scale(0.4) rotate(-294deg);
+      transform: translate(82px, 2px) scale(0.6) rotate(51deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, 0px) scale(1) rotate(0deg);
+      transform: translate(0, 1px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -683,11 +683,11 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(112px, -13px) scale(1.8) rotate(172deg);
+      transform: translate(101px, -17px) scale(1) rotate(-117deg);
       opacity: 1;
     }
     40% {
-      transform: translate(102px, 7px) scale(0.6) rotate(261deg);
+      transform: translate(107px, -12px) scale(0.4) rotate(-135deg);
       opacity: 0;
     }
     60% {
@@ -704,15 +704,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(98px, 13px) scale(1.8) rotate(240deg);
+      transform: translate(117px, 12px) scale(1) rotate(-225deg);
       opacity: 1;
     }
     40% {
-      transform: translate(111px, -4px) scale(0.4) rotate(16deg);
+      transform: translate(98px, -1px) scale(0.8) rotate(-164deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -3px) scale(1) rotate(0deg);
+      transform: translate(0, 1px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -725,15 +725,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(120px, -1px) scale(1.4) rotate(57deg);
+      transform: translate(88px, -14px) scale(1.2) rotate(-191deg);
       opacity: 1;
     }
     40% {
-      transform: translate(88px, 18px) scale(0.8) rotate(178deg);
+      transform: translate(116px, 3px) scale(0.6) rotate(-102deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -3px) scale(1) rotate(0deg);
+      transform: translate(0, 0px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -746,15 +746,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     20% {
-      transform: translate(90px, -13px) scale(1.6) rotate(-249deg);
+      transform: translate(119px, 13px) scale(1) rotate(183deg);
       opacity: 1;
     }
     40% {
-      transform: translate(106px, 0px) scale(0.6) rotate(183deg);
+      transform: translate(108px, 2px) scale(0.4) rotate(-42deg);
       opacity: 0;
     }
     60% {
-      transform: translate(0, -2px) scale(1) rotate(0deg);
+      transform: translate(0, -3px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -767,15 +767,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(90px, 0px) scale(1.6) rotate(315deg);
+      transform: translate(115px, -7px) scale(1.6) rotate(9deg);
       opacity: 1;
     }
     50% {
-      transform: translate(91px, -16px) scale(0.4) rotate(127deg);
+      transform: translate(106px, 9px) scale(0.6) rotate(345deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 1px) scale(1) rotate(0deg);
+      transform: translate(0, 3px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -788,15 +788,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(120px, 15px) scale(1.2) rotate(-237deg);
+      transform: translate(110px, 11px) scale(1.4) rotate(282deg);
       opacity: 1;
     }
     50% {
-      transform: translate(103px, -19px) scale(0.4) rotate(-301deg);
+      transform: translate(117px, 20px) scale(0.6) rotate(111deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 2px) scale(1) rotate(0deg);
+      transform: translate(0, 1px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -809,15 +809,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(99px, -2px) scale(1) rotate(77deg);
+      transform: translate(111px, 13px) scale(1) rotate(6deg);
       opacity: 1;
     }
     50% {
-      transform: translate(105px, 16px) scale(0.4) rotate(344deg);
+      transform: translate(102px, 18px) scale(0.8) rotate(-269deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 1px) scale(1) rotate(0deg);
+      transform: translate(0, 4px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
@@ -830,15 +830,15 @@
       transform: translate(0, 0) scale(1) rotate(0deg);
     }
     35% {
-      transform: translate(115px, -1px) scale(1.4) rotate(-214deg);
+      transform: translate(85px, 4px) scale(1.2) rotate(318deg);
       opacity: 1;
     }
     50% {
-      transform: translate(86px, 5px) scale(0.8) rotate(-131deg);
+      transform: translate(97px, 18px) scale(0.6) rotate(-65deg);
       opacity: 0;
     }
     70% {
-      transform: translate(0, 4px) scale(1) rotate(0deg);
+      transform: translate(0, 3px) scale(1) rotate(0deg);
       opacity: 0;
     }
     100% {
