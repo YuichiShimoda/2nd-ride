@@ -98,6 +98,10 @@ body::-webkit-scrollbar
 #wrap
 	overflow: hidden
 	min-height: 100vh
+	background: url("../image/appointment/bg-sp.webp")
+	background-attachment: fixed
+	background-size: cover
+	background-position: top center
 *::selection
 	background: #ddd
 *::-webkit-scrollbar
@@ -172,10 +176,10 @@ body::-webkit-scrollbar
 		padding: 20vh 0 70px
 	+bp450
 		padding: 20vh 0 70px
-		background: url("../image/appointment/bg-sp.webp")
-		background-attachment: fixed
-		background-size: contain
-		background-position: top center
+		background: initial
+		background-attachment: initial
+		background-size: initial
+		background-position: initial
 	&.is-show
 		.content-box
 			.left-box

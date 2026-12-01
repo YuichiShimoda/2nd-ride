@@ -6220,6 +6220,14 @@ body::-webkit-scrollbar {
     box-shadow: 0px 2px 4px #00a000, 0px 2px 48px rgba(0, 160, 0, 0.3);
   }
 }
+@keyframes telop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
 @keyframes crossBounceDown {
   0% {
     transform: translateY(0);
