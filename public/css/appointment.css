@@ -85,12 +85,12 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 500px) {
   #fv {
-    padding: 20vh 0 70px;
+    padding: 10vh 0 70px;
   }
 }
 @media screen and (max-width: 450px) {
   #fv {
-    padding: 20vh 0 70px;
+    padding: 10vh 0 70px;
     background: url("../image/appointment/bg-sp.webp");
     background-attachment: fixed;
     background-size: cover;
@@ -309,12 +309,12 @@ body::-webkit-scrollbar {
 }
 @media screen and (max-width: 450px) {
   #fv .content-box .left-box {
-    margin: 0 auto 11vh;
+    margin: 0 auto 5vh;
   }
 }
 @media screen and (max-width: 400px) {
   #fv .content-box .left-box {
-    margin: 0 auto 11vh;
+    margin: 0 auto 5vh;
   }
 }
 #fv .content-box .left-box .en {
