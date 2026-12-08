@@ -550,8 +550,8 @@
 					</div>
 					<div class="video-ele">
 						<div class="inner-box">
-							<div class="img-box" style="position: initial; opacity: 1.0;">
-								<img class="img lazyload" data-src="{{ asset('/image/top/category/hobby.webp') }}" alt="おもちゃ">
+							<div class="base-box">
+								<video class="video" preload="none" autoplay loop muted playsinline disablepictureinpicture data-src="{{ asset('/movie/top/category/hobby.mp4') }}"></video>
 							</div>
 							<h2 class="cat-tit">ホビー</h2>
 							<ul class="desc-box">
@@ -574,6 +574,9 @@
 								<path d="M61.1913 0V61H59.1913V2H0.23822V0H61.1913Z" fill="white"/>
 								<path d="M60.9453 1.81348L1.41406 61.3906L0 59.9775L59.5303 0.399414L60.9453 1.81348Z" fill="white"/>
 							</svg>
+							<div class="img-box">
+								<img class="img lazyload" data-src="{{ asset('/image/top/category/hobby.webp') }}" alt="おもちゃ">
+							</div>
 							<div class="bg"></div>
 						</div>
 					</div>
