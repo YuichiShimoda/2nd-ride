@@ -400,8 +400,6 @@ ScrollTrigger.create({
 
 $(function () {
     const $video = $('#category .video-ele:nth-of-type(5) .video');
-    console.log($video[0]);
-    console.log($video[0]?.tagName);
     const isMobile = window.matchMedia('(max-width: 600px)').matches;
     const src = isMobile ? $video.data('sp-src') : $video.data('pc-src');
     $video.attr('src', src);
