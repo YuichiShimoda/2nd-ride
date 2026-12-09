@@ -551,7 +551,7 @@
 					<div class="video-ele">
 						<div class="inner-box">
 							<div class="base-box">
-								<video class="video" preload="none" autoplay loop muted playsinline disablepictureinpicture data-src="{{ asset('/movie/top/category/hobby.mp4') }}"></video>
+								<video class="video" preload="none" autoplay loop muted playsinline disablepictureinpicture data-pc-src="{{ asset('/movie/top/category/hobby-pc.mp4') }}" data-sp-src="{{ asset('/movie/top/category/hobby-sp.mp4') }}"></video>
 							</div>
 							<h2 class="cat-tit">ホビー</h2>
 							<ul class="desc-box">
