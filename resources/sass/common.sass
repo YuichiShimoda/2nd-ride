@@ -91,6 +91,9 @@ $black-bg: #232523
 
 
 body
+	max-width: 1920px
+	margin: 0 auto
+	background: #fff
 	overflow-x: hidden
 	scrollbar-width: none
 	-ms-overflow-style: none
@@ -128,7 +131,13 @@ body::-webkit-scrollbar
 	margin: auto
 	// background: #000
 	z-index: 1000
+	isolation: auto
+	mix-blend-mode: difference
 	transition: all 0.5s ease-in-out
+	&.on-green
+		mix-blend-mode: initial
+	&.on-green2
+		mix-blend-mode: initial
 	.ham-box
 		display: block
 		width: fit-content

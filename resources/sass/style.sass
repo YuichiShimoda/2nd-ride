@@ -247,9 +247,13 @@ body::-webkit-scrollbar
 #mv
 	display: block
 	width: 100%
+	max-width: 1920px
 	height: 150vh
 	position: fixed
 	top: 0
+	left: 0
+	right: 0
+	margin: auto
 	z-index: 210
 	.container
 		display: block
@@ -708,9 +712,13 @@ body::-webkit-scrollbar
 #belief
 	display: block
 	width: 100%
+	max-width: 1920px
 	height: 120vh
 	position: fixed
 	top: 0
+	left: 0
+	right: 0
+	margin: auto
 	z-index: 209
 	pointer-events: none
 	will-change: transform
@@ -797,9 +805,10 @@ body::-webkit-scrollbar
 							margin-top: 30px
 							font-weight: 400
 							font-size: 10px
-							line-height: 1.0
+							line-height: 1.5
 							font-family: $noto-sans
 							letter-spacing: 0.05em
+							text-align: center
 							color: #777
 							opacity: 0.0
 							filter: blur(3px)
@@ -1512,7 +1521,7 @@ body::-webkit-scrollbar
 				justify-content: space-between
 				align-items: flex-start
 				flex-wrap: wrap
-				width: calc(100vw - 160px)
+				width: calc(100% - 160px)
 				margin: 80vh auto 0
 				z-index: 10
 				position: relative
@@ -2765,7 +2774,7 @@ body::-webkit-scrollbar
 				justify-content: space-between
 				align-items: center
 				flex-wrap: wrap
-				width: calc(100vw - 300px)
+				width: calc(100% - 300px)
 				margin: 0 auto
 				+bp1750
 					width: calc(100vw - 240px)
@@ -3031,7 +3040,7 @@ body::-webkit-scrollbar
 			display: flex
 			justify-content: space-between
 			align-items: flex-end
-			width: calc(100vw - 300px)
+			width: calc(100% - 300px)
 			margin: 0 auto 0
 			+bp1750
 				width: calc(100vw - 240px)
@@ -3332,7 +3341,7 @@ body::-webkit-scrollbar
 			justify-content: space-between
 			align-items: center
 			flex-wrap: wrap
-			width: calc(100vw - 300px)
+			width: calc(100% - 300px)
 			padding-bottom: 50vh
 			margin: 15vh auto 0
 			+bp1750
@@ -3605,6 +3614,7 @@ body::-webkit-scrollbar
 #result
 	display: block
 	width: 100%
+	max-width: 1920px
 	height: 200vh
 	position: fixed
 	top: 0
@@ -3656,7 +3666,7 @@ body::-webkit-scrollbar
 				.left-box
 					position: absolute
 					top: 0
-					left: calc(0.476*100vw - 634.3px)
+					left: calc(0.476*100% - 634.3px)
 					bottom: 0
 					margin: auto
 					display: block
@@ -3813,7 +3823,7 @@ body::-webkit-scrollbar
 				.fig-box
 					position: absolute
 					top: 30%
-					right: calc(0.357*100vw - 235.7px)
+					right: calc(0.357*100% - 235.7px)
 					display: block
 					width: fit-content
 					height: fit-content

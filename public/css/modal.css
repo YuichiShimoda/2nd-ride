@@ -10,7 +10,10 @@
   position: fixed;
   top: 0;
   left: 0;
+  right: 0;
+  margin: auto;
   width: 100vw;
+  max-width: 1920px;
   height: 100vh;
   background: #232523;
   z-index: 99997;
